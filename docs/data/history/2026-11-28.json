@@ -1,5 +1,629 @@
 {
  "games": {
+  "KXNCAAFSPREAD-26DEC04SDSUBSU": {
+   "away_team": "San Diego St.",
+   "decision": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 38,
+    "fraction_traded": 0.219,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 8227,
+    "open_interest": 54,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 3 usable strikes of 32.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 21.0,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 38,
+    "fraction_traded": 0.219,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 8227,
+    "open_interest": 54,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 3 usable strikes of 32.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 21.0,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "Boise St.",
+   "kickoff": "2026-12-04T19:00:00+00:00",
+   "title": "San Diego St. vs Boise St."
+  },
+  "KXNCAAFSPREAD-26DEC05TEXUGA": {
+   "away_team": "Texas",
+   "decision": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 23056,
+    "fraction_traded": 0.323,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 5799,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 7 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 7 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 7 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 11.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 23056,
+    "fraction_traded": 0.323,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 5799,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 7 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 7 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 7 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 11.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "Georgia",
+   "kickoff": "2026-12-05T19:00:00+00:00",
+   "title": "Texas vs Georgia"
+  },
+  "KXNCAAFSPREAD-26DEC05TOLBUFF": {
+   "away_team": "Toledo",
+   "decision": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 492,
+    "fraction_traded": 0.097,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 221,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 2 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -10.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 492,
+    "fraction_traded": 0.097,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 221,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 2 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -10.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "Buffalo",
+   "kickoff": "2026-12-05T19:00:00+00:00",
+   "title": "Toledo vs Buffalo"
+  },
+  "KXNCAAFSPREAD-26DEC05WAKEMIA": {
+   "away_team": "Wake Forest",
+   "decision": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": 0.55,
+    "blended_margin": 2.86,
+    "dollar_volume": 1192,
+    "fraction_traded": 0.172,
+    "implied_margin": 2.86,
+    "kalshi_weight": 1.0,
+    "margin_high": 3.29,
+    "margin_low": 2.75,
+    "master_margin": 2.86,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 2236,
+    "pick": {
+     "confidence": "no-play",
+     "edge": 0.0,
+     "estimate": 2.86,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "No Vegas line available - enter one to grade this game.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 2.86,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 2.86,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 4.3,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "C",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": 0.55,
+    "blended_margin": 2.86,
+    "dollar_volume": 1192,
+    "fraction_traded": 0.172,
+    "implied_margin": 2.86,
+    "kalshi_weight": 1.0,
+    "margin_high": 3.29,
+    "margin_low": 2.75,
+    "master_margin": 2.86,
+    "minutes_before_kickoff": 9667,
+    "open_interest": 2236,
+    "pick": {
+     "confidence": "no-play",
+     "edge": 0.0,
+     "estimate": 2.86,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "No Vegas line available - enter one to grade this game.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 2.86,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 2.86,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 4.3,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "C",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "Miami (FL)",
+   "kickoff": "2026-12-05T19:00:00+00:00",
+   "title": "Wake Forest vs Miami (FL)"
+  },
   "KXNCAAFSPREAD-26NOV24KENTEMU": {
    "away_team": "Kent St.",
    "decision": {
@@ -628,7 +1252,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 23.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -647,9 +1271,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 23.5,
-    "margin_low": 21.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Air Force vs New Mexico"
   },
@@ -754,9 +1378,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 7.5,
-    "margin_low": 6.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Appalachian St. vs South Alabama"
   },
@@ -917,7 +1541,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -8.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": true,
@@ -936,9 +1560,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -7.5,
-    "margin_low": -9.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Buffalo vs Akron"
   },
@@ -1099,7 +1723,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -16.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1118,9 +1742,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -14.5,
-    "margin_low": -16.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Florida vs Florida St."
   },
@@ -1281,7 +1905,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 23.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1300,9 +1924,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 23.5,
-    "margin_low": 20.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Minnesota vs Wisconsin"
   },
@@ -1482,9 +2106,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 24.5,
-    "margin_low": 23.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Mississippi St. vs Ole Miss"
   },
@@ -1664,9 +2288,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -6.5,
-    "margin_low": -7.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "North Dakota St. vs San Jose St."
   },
@@ -1846,9 +2470,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 24.5,
-    "margin_low": 23.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Nebraska vs Iowa"
   },
@@ -1953,9 +2577,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -3.5,
-    "margin_low": -4.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Temple vs Memphis"
   },
@@ -2135,9 +2759,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -9.5,
-    "margin_low": -10.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Texas vs Texas A&M"
   },
@@ -2317,9 +2941,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 6.5,
-    "margin_low": 5.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Tulsa vs UTSA"
   },
@@ -2424,9 +3048,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -2.5,
-    "margin_low": -3.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Toledo vs Ohio"
   },
@@ -2606,9 +3230,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 24.5,
-    "margin_low": 23.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "West Virginia vs Utah"
   },
@@ -2766,6 +3390,32 @@
    },
    "home_team": "Rice",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -17.5,
+    "margin_low": -20.5,
+    "source": "kalshi"
+   },
    "title": "Army vs Rice"
   },
   "KXNCAAFSPREAD-26NOV28ASUARIZ": {
@@ -3315,6 +3965,32 @@
    },
    "home_team": "Miami (FL)",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 35.5,
+    "margin_low": 33.5,
+    "source": "kalshi"
+   },
    "title": "Boston College vs Miami (FL)"
   },
   "KXNCAAFSPREAD-26NOV28BSUCSU": {
@@ -3327,6 +4003,32 @@
    "away_team": "Coastal Carolina",
    "home_team": "James Madison",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": 53.5,
+    "source": "kalshi"
+   },
    "title": "Coastal Carolina vs James Madison"
   },
   "KXNCAAFSPREAD-26NOV28CINBYU": {
@@ -3483,12 +4185,64 @@
    },
    "home_team": "BYU",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 33.5,
+    "margin_low": 30.5,
+    "source": "kalshi"
+   },
    "title": "Cincinnati vs BYU"
   },
   "KXNCAAFSPREAD-26NOV28CMUBALL": {
    "away_team": "Central Michigan",
    "home_team": "Ball St.",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -6.5,
+    "margin_low": -7.5,
+    "source": "kalshi"
+   },
    "title": "Central Michigan vs Ball St."
   },
   "KXNCAAFSPREAD-26NOV28CONNWYO": {
@@ -3645,6 +4399,32 @@
    },
    "home_team": "Wyoming",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": -6.5,
+    "margin_low": -7.5,
+    "source": "kalshi"
+   },
    "title": "UConn vs Wyoming"
   },
   "KXNCAAFSPREAD-26NOV28DUKEWAKE": {
@@ -3801,6 +4581,32 @@
    },
    "home_team": "Wake Forest",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 24.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 24.5,
+    "margin_low": 23.5,
+    "source": "kalshi"
+   },
    "title": "Duke vs Wake Forest"
   },
   "KXNCAAFSPREAD-26NOV28FAUECU": {
@@ -3882,6 +4688,32 @@
    },
    "home_team": "East Carolina",
    "kickoff": "2026-11-28T18:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -23.5,
+    "margin_low": -26.5,
+    "source": "kalshi"
+   },
    "title": "Florida Atlantic vs East Carolina"
   },
   "KXNCAAFSPREAD-26NOV28GTUGA": {
@@ -4038,6 +4870,32 @@
    },
    "home_team": "Georgia",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 63.5,
+    "margin_low": 60.5,
+    "source": "kalshi"
+   },
    "title": "Georgia Tech vs Georgia"
   },
   "KXNCAAFSPREAD-26NOV28ILLNW": {
@@ -4119,12 +4977,70 @@
    },
    "home_team": "Northwestern",
    "kickoff": "2026-11-28T17:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": true,
+    "home_margin": 14.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": true
+     }
+    },
+    "margin_high": 14.5,
+    "margin_low": 13.5,
+    "source": "kalshi"
+   },
    "title": "Illinois vs Northwestern"
+  },
+  "KXNCAAFSPREAD-26NOV28IWMONT": {
+   "away_team": "Incarnate Word",
+   "home_team": "Montana",
+   "kickoff": "2026-11-29T01:00:00+00:00",
+   "title": "Incarnate Word vs Montana"
   },
   "KXNCAAFSPREAD-26NOV28JVSTDEL": {
    "away_team": "Jacksonville St.",
    "home_team": "Delaware",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -14.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -13.5,
+    "margin_low": -14.5,
+    "source": "kalshi"
+   },
    "title": "Jacksonville St. vs Delaware"
   },
   "KXNCAAFSPREAD-26NOV28KENNWKU": {
@@ -4206,6 +5122,32 @@
    },
    "home_team": "Western Kentucky",
    "kickoff": "2026-11-28T18:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -4.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": false
+     }
+    },
+    "margin_high": -3.5,
+    "margin_low": -4.5,
+    "source": "kalshi"
+   },
    "title": "Kennesaw St. vs Western Kentucky"
   },
   "KXNCAAFSPREAD-26NOV28KSUISU": {
@@ -4362,6 +5304,32 @@
    },
    "home_team": "Iowa St.",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 20.5,
+    "margin_low": 17.5,
+    "source": "kalshi"
+   },
    "title": "Kansas St. vs Iowa St."
   },
   "KXNCAAFSPREAD-26NOV28KUOKST": {
@@ -4674,6 +5642,32 @@
    },
    "home_team": "Missouri St.",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": true,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -21.5,
+    "margin_low": -23.5,
+    "source": "kalshi"
+   },
    "title": "Liberty vs Missouri St."
   },
   "KXNCAAFSPREAD-26NOV28LOUUK": {
@@ -4830,6 +5824,32 @@
    },
    "home_team": "Kentucky",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 3.5,
+    "margin_low": 2.5,
+    "source": "kalshi"
+   },
    "title": "Louisville vs Kentucky"
   },
   "KXNCAAFSPREAD-26NOV28LSUARK": {
@@ -4986,18 +6006,96 @@
    },
    "home_team": "Arkansas",
    "kickoff": "2026-11-28T17:45:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -14.5,
+    "margin_low": -16.5,
+    "source": "kalshi"
+   },
    "title": "LSU vs Arkansas"
   },
   "KXNCAAFSPREAD-26NOV28LTGASO": {
    "away_team": "Louisiana Tech",
    "home_team": "Georgia Southern",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": 37.5,
+    "source": "kalshi"
+   },
    "title": "Louisiana Tech vs Georgia Southern"
   },
   "KXNCAAFSPREAD-26NOV28MASSBGSU": {
    "away_team": "UMass",
    "home_team": "Bowling Green",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -2.5,
+    "margin_low": -3.5,
+    "source": "kalshi"
+   },
    "title": "UMass vs Bowling Green"
   },
   "KXNCAAFSPREAD-26NOV28MICHOSU": {
@@ -5154,6 +6252,32 @@
    },
    "home_team": "Ohio St.",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 45.5,
+    "margin_low": 42.5,
+    "source": "kalshi"
+   },
    "title": "Michigan vs Ohio St."
   },
   "KXNCAAFSPREAD-26NOV28MRSHULM": {
@@ -5235,6 +6359,32 @@
    },
    "home_team": "Louisiana-Monroe",
    "kickoff": "2026-11-28T18:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -10.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": true
+     }
+    },
+    "margin_high": -9.5,
+    "margin_low": -10.5,
+    "source": "kalshi"
+   },
    "title": "Marshall vs Louisiana-Monroe"
   },
   "KXNCAAFSPREAD-26NOV28MSURUTG": {
@@ -5391,6 +6541,32 @@
    },
    "home_team": "Rutgers",
    "kickoff": "2026-11-28T21:15:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -4.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": true
+     }
+    },
+    "margin_high": -3.5,
+    "margin_low": -4.5,
+    "source": "kalshi"
+   },
    "title": "Michigan St. vs Rutgers"
   },
   "KXNCAAFSPREAD-26NOV28NAVYCHAR": {
@@ -5547,6 +6723,32 @@
    },
    "home_team": "Charlotte",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -2.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": -1.5,
+    "margin_low": -2.5,
+    "source": "kalshi"
+   },
    "title": "Navy vs Charlotte"
   },
   "KXNCAAFSPREAD-26NOV28NCSTUNC": {
@@ -5703,6 +6905,32 @@
    },
    "home_team": "North Carolina",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 30.5,
+    "margin_low": 27.5,
+    "source": "kalshi"
+   },
    "title": "NC St. vs North Carolina"
   },
   "KXNCAAFSPREAD-26NOV28NDSYR": {
@@ -5859,12 +7087,70 @@
    },
    "home_team": "Syracuse",
    "kickoff": "2026-11-28T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": true,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -33.5,
+    "margin_low": -35.5,
+    "source": "kalshi"
+   },
    "title": "Notre Dame vs Syracuse"
+  },
+  "KXNCAAFSPREAD-26NOV28NEVUNLV": {
+   "away_team": "Nevada",
+   "home_team": "UNLV",
+   "kickoff": "2026-11-29T02:00:00+00:00",
+   "title": "Nevada vs UNLV"
   },
   "KXNCAAFSPREAD-26NOV28NMSUMTU": {
    "away_team": "New Mexico St.",
    "home_team": "Middle Tennessee",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 14.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 14.5,
+    "margin_low": 13.5,
+    "source": "kalshi"
+   },
    "title": "New Mexico St. vs Middle Tennessee"
   },
   "KXNCAAFSPREAD-26NOV28OKLAMIZZ": {
@@ -6021,7 +7307,114 @@
    },
    "home_team": "Missouri",
    "kickoff": "2026-11-28T21:15:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": true,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": -2.5,
+    "margin_low": -3.5,
+    "source": "kalshi"
+   },
    "title": "Oklahoma vs Missouri"
+  },
+  "KXNCAAFSPREAD-26NOV28ORSTFRES": {
+   "away_team": "Oregon St.",
+   "final": {
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": 0.8,
+    "blended_margin": 1.25,
+    "dollar_volume": 98969,
+    "fraction_traded": 0.655,
+    "implied_margin": 1.16,
+    "kalshi_weight": 0.934,
+    "margin_high": 1.5,
+    "margin_low": 0.7,
+    "master_margin": 0.93,
+    "minutes_before_kickoff": 67,
+    "open_interest": 124884,
+    "pick": {
+     "confidence": "lean",
+     "edge": -1.5691709999999999,
+     "estimate": 0.9308290000000001,
+     "line": 2.5,
+     "p_cover": 0.5454085657821015,
+     "p_push": 0.0,
+     "reason": "Estimate Fresno St. -0.9; line is Fresno St. -2.5. At that number the market gives Oregon St. a 55% chance to cover. Edge 1.6 pts. Blend: 16% kalshi spread / 84% kalshi ml. Take Oregon St. +2.5.",
+     "side": "away",
+     "strategy_version": "v2",
+     "team": "Oregon St."
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "lean",
+      "edge": -1.6400000000000001,
+      "estimate": 0.86,
+      "line": 2.5,
+      "p_cover": 0.5474461498954784,
+      "p_push": 0.0,
+      "reason": "Estimate Fresno St. -0.9; line is Fresno St. -2.5. At that number the market gives Oregon St. a 55% chance to cover. Edge 1.6 pts. Take Oregon St. +2.5.",
+      "side": "away",
+      "team": "Oregon St."
+     },
+     "kalshi_spread": {
+      "confidence": "lean",
+      "edge": -1.34,
+      "estimate": 1.16,
+      "line": 2.5,
+      "p_cover": 0.5388057695783592,
+      "p_push": 0.0,
+      "reason": "Estimate Fresno St. -1.2; line is Fresno St. -2.5. At that number the market gives Oregon St. a 54% chance to cover. Edge 1.3 pts. Take Oregon St. +2.5.",
+      "side": "away",
+      "team": "Oregon St."
+     },
+     "master": {
+      "confidence": "lean",
+      "edge": -1.5691709999999999,
+      "estimate": 0.9308290000000001,
+      "line": 2.5,
+      "p_cover": 0.5454085657821015,
+      "p_push": 0.0,
+      "reason": "Estimate Fresno St. -0.9; line is Fresno St. -2.5. At that number the market gives Oregon St. a 55% chance to cover. Edge 1.6 pts. Blend: 16% kalshi spread / 84% kalshi ml. Take Oregon St. +2.5.",
+      "side": "away",
+      "strategy_version": "v2",
+      "team": "Oregon St."
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.10000000000000009,
+      "estimate": 2.6,
+      "line": 2.5,
+      "p_cover": 0.5029017561209971,
+      "p_push": 0.0,
+      "reason": "Market and line agree to within 0.1 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "B",
+    "vegas_home_favored_by": 2.5
+   },
+   "home_team": "Fresno St.",
+   "kickoff": "2026-11-29T03:00:00+00:00",
+   "title": "Oregon St. vs Fresno St."
   },
   "KXNCAAFSPREAD-26NOV28PITTCAL": {
    "away_team": "Pittsburgh",
@@ -6333,6 +7726,32 @@
    },
    "home_team": "Maryland",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 1.5,
+    "margin_low": -1.5,
+    "source": "kalshi"
+   },
    "title": "Penn St. vs Maryland"
   },
   "KXNCAAFSPREAD-26NOV28PURIND": {
@@ -6569,26 +7988,26 @@
     "vegas_home_favored_by": 13.5
    },
    "final": {
-    "at": "2026-11-28T11:24:54.251555+00:00",
-    "band": 0.38,
-    "blended_margin": 13.34,
-    "dollar_volume": 19993,
-    "fraction_traded": 0.29,
-    "implied_margin": 13.33,
-    "kalshi_weight": 0.985,
+    "at": "2026-11-29T01:53:07.871107+00:00",
+    "band": 0.48,
+    "blended_margin": 13.3,
+    "dollar_volume": 38358,
+    "fraction_traded": 0.935,
+    "implied_margin": 13.29,
+    "kalshi_weight": 0.975,
     "margin_high": 13.5,
-    "margin_low": 13.12,
-    "master_margin": 13.41,
-    "minutes_before_kickoff": 995,
-    "open_interest": 31358,
+    "margin_low": 13.02,
+    "master_margin": 13.31,
+    "minutes_before_kickoff": 127,
+    "open_interest": 56032,
     "pick": {
      "confidence": "no-play",
-     "edge": -0.08860499999999938,
-     "estimate": 13.411395,
+     "edge": -0.1852689999999999,
+     "estimate": 13.314731,
      "line": 13.5,
-     "p_cover": 0.5026170678588902,
+     "p_cover": 0.5053889934201002,
      "p_push": 0.0,
-     "reason": "Line sits inside the market's own 0.4pt uncertainty band (+13.1 to +13.5); no edge worth acting on.",
+     "reason": "Line sits inside the market's own 0.5pt uncertainty band (+13.0 to +13.5); no edge worth acting on.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -6596,10 +8015,10 @@
     "picks": {
      "kalshi_ml": {
       "confidence": "no-play",
-      "edge": 0.16999999999999993,
-      "estimate": 13.67,
+      "edge": -0.16999999999999993,
+      "estimate": 13.33,
       "line": 13.5,
-      "p_cover": 0.5050210557326241,
+      "p_cover": 0.5049448881779768,
       "p_push": 0.0,
       "reason": "Market and line agree to within 0.2 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
@@ -6607,10 +8026,10 @@
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": -0.16999999999999993,
-      "estimate": 13.33,
+      "edge": -0.21000000000000085,
+      "estimate": 13.29,
       "line": 13.5,
-      "p_cover": 0.505021055732624,
+      "p_cover": 0.5061082865359593,
       "p_push": 0.0,
       "reason": "Market and line agree to within 0.2 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
@@ -6618,12 +8037,12 @@
      },
      "master": {
       "confidence": "no-play",
-      "edge": -0.08860499999999938,
-      "estimate": 13.411395,
+      "edge": -0.1852689999999999,
+      "estimate": 13.314731,
       "line": 13.5,
-      "p_cover": 0.5026170678588902,
+      "p_cover": 0.5053889934201002,
       "p_push": 0.0,
-      "reason": "Line sits inside the market's own 0.4pt uncertainty band (+13.1 to +13.5); no edge worth acting on.",
+      "reason": "Line sits inside the market's own 0.5pt uncertainty band (+13.0 to +13.5); no edge worth acting on.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -6633,14 +8052,14 @@
       "edge": 5.300000000000001,
       "estimate": 18.8,
       "line": 13.5,
-      "p_cover": 0.6516219302451772,
+      "p_cover": 0.6494623502396487,
       "p_push": 0.0,
       "reason": "Estimate Hawai'i -18.8; line is Hawai'i -13.5. At that number the market gives Hawai'i a 65% chance to cover. Edge 5.3 pts. Take Hawai'i -13.5.",
       "side": "home",
       "team": "Hawai'i"
      }
     },
-    "tier": "C",
+    "tier": "A",
     "vegas_home_favored_by": 13.5
    },
    "home_team": "Hawai'i",
@@ -6801,6 +8220,32 @@
    },
    "home_team": "Clemson",
    "kickoff": "2026-11-28T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 4.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": null
+     }
+    },
+    "margin_high": 4.5,
+    "margin_low": 3.5,
+    "source": "kalshi"
+   },
    "title": "South Carolina vs Clemson"
   },
   "KXNCAAFSPREAD-26NOV28SDSUWSU": {
@@ -6963,6 +8408,32 @@
    "away_team": "Sam Houston",
    "home_team": "Florida International",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 13.5,
+    "margin_low": 11.5,
+    "source": "kalshi"
+   },
    "title": "Sam Houston vs Florida International"
   },
   "KXNCAAFSPREAD-26NOV28SMUSTAN": {
@@ -7119,6 +8590,32 @@
    },
    "home_team": "Stanford",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 1.5,
+    "margin_low": -1.5,
+    "source": "kalshi"
+   },
    "title": "SMU vs Stanford"
   },
   "KXNCAAFSPREAD-26NOV28TENNVAN": {
@@ -7281,6 +8778,32 @@
    "away_team": "Troy",
    "home_team": "Arkansas St.",
    "kickoff": "2026-11-28T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 14.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 14.5,
+    "margin_low": 13.5,
+    "source": "kalshi"
+   },
    "title": "Troy vs Arkansas St."
   },
   "KXNCAAFSPREAD-26NOV28TULNUSF": {
@@ -7362,6 +8885,32 @@
    },
    "home_team": "South Florida",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 10.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": true
+     }
+    },
+    "margin_high": 10.5,
+    "margin_low": 9.5,
+    "source": "kalshi"
+   },
    "title": "Tulane vs South Florida"
   },
   "KXNCAAFSPREAD-26NOV28TXSTUSU": {
@@ -7674,6 +9223,32 @@
    },
    "home_team": "North Texas",
    "kickoff": "2026-11-28T21:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 16.5,
+    "margin_low": 14.5,
+    "source": "kalshi"
+   },
    "title": "UAB vs North Texas"
   },
   "KXNCAAFSPREAD-26NOV28UCFCOLO": {
@@ -7830,12 +9405,64 @@
    },
    "home_team": "Colorado",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": false,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": false,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": false,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": false,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 19.5,
+    "margin_low": 16.5,
+    "source": "kalshi"
+   },
    "title": "UCF vs Colorado"
   },
   "KXNCAAFSPREAD-26NOV28ULLGAST": {
    "away_team": "Louisiana",
    "home_team": "Georgia St.",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -2.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -1.5,
+    "margin_low": -2.5,
+    "source": "kalshi"
+   },
    "title": "Louisiana vs Georgia St."
   },
   "KXNCAAFSPREAD-26NOV28USCUCLA": {
@@ -7992,6 +9619,32 @@
    },
    "home_team": "UCLA",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": -33.5,
+    "margin_low": -36.5,
+    "source": "kalshi"
+   },
    "title": "USC vs UCLA"
   },
   "KXNCAAFSPREAD-26NOV28USMODU": {
@@ -8148,6 +9801,32 @@
    },
    "home_team": "Old Dominion",
    "kickoff": "2026-11-28T18:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -17.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -16.5,
+    "margin_low": -17.5,
+    "source": "kalshi"
+   },
    "title": "Southern Miss vs Old Dominion"
   },
   "KXNCAAFSPREAD-26NOV28UTEPNIU": {
@@ -8304,6 +9983,32 @@
    },
    "home_team": "Northern Illinois",
    "kickoff": "2026-11-28T20:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 7.5,
+    "margin_low": 6.5,
+    "source": "kalshi"
+   },
    "title": "UTEP vs Northern Illinois"
   },
   "KXNCAAFSPREAD-26NOV28UVAVT": {
@@ -8460,6 +10165,32 @@
    },
    "home_team": "Virginia Tech",
    "kickoff": "2026-11-28T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -23.5,
+    "margin_low": -26.5,
+    "source": "kalshi"
+   },
    "title": "Virginia vs Virginia Tech"
   },
   "KXNCAAFSPREAD-26NOV28WASHORE": {
