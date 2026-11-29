@@ -154,6 +154,32 @@
    },
    "home_team": "Georgia Southern",
    "kickoff": "2026-12-04T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 38.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Louisiana Tech vs Georgia Southern"
   },
   "KXNCAAFSPREAD-26DEC04SDSUBSU": {
@@ -3705,7 +3731,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -18.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -3724,9 +3750,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -17.5,
-    "margin_low": -20.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Army vs Rice"
   },
@@ -3906,9 +3932,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 21.5,
-    "margin_low": 20.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Arizona St. vs Arizona"
   },
@@ -4088,9 +4114,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -6.5,
-    "margin_low": -7.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Auburn vs Alabama"
   },
@@ -4195,9 +4221,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 3.5,
-    "margin_low": 2.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Baylor vs Houston"
   },
@@ -4358,7 +4384,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 34.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -4377,9 +4403,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 35.5,
-    "margin_low": 33.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Boston College vs Miami (FL)"
   },
@@ -4409,9 +4435,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -20.5,
-    "margin_low": -21.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Boise St. vs Colorado St."
   },
@@ -4422,7 +4448,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 56.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -4442,8 +4468,8 @@
      }
     },
     "margin_high": null,
-    "margin_low": 53.5,
-    "source": "kalshi"
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Coastal Carolina vs James Madison"
   },
@@ -4604,7 +4630,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 32.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -4623,9 +4649,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 33.5,
-    "margin_low": 30.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Cincinnati vs BYU"
   },
@@ -4655,9 +4681,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -6.5,
-    "margin_low": -7.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Central Michigan vs Ball St."
   },
@@ -4837,9 +4863,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -6.5,
-    "margin_low": -7.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "UConn vs Wyoming"
   },
@@ -5019,9 +5045,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 24.5,
-    "margin_low": 23.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Duke vs Wake Forest"
   },
@@ -5107,7 +5133,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -26.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -5126,9 +5152,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -23.5,
-    "margin_low": -26.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Florida Atlantic vs East Carolina"
   },
@@ -5289,7 +5315,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 63.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -5308,9 +5334,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 63.5,
-    "margin_low": 60.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Georgia Tech vs Georgia"
   },
@@ -5415,9 +5441,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 14.5,
-    "margin_low": 13.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Illinois vs Northwestern"
   },
@@ -5428,7 +5454,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 16.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -5447,9 +5473,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 16.5,
-    "margin_low": 12.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Incarnate Word vs Montana"
   },
@@ -5479,9 +5505,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -13.5,
-    "margin_low": -14.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Jacksonville St. vs Delaware"
   },
@@ -5586,9 +5612,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -3.5,
-    "margin_low": -4.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Kennesaw St. vs Western Kentucky"
   },
@@ -5749,7 +5775,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 18.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -5768,9 +5794,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 20.5,
-    "margin_low": 17.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Kansas St. vs Iowa St."
   },
@@ -5950,9 +5976,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 2.5,
-    "margin_low": 1.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Kansas vs Oklahoma St."
   },
@@ -6113,7 +6139,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -23.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": true,
@@ -6132,9 +6158,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -21.5,
-    "margin_low": -23.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Liberty vs Missouri St."
   },
@@ -6314,9 +6340,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 3.5,
-    "margin_low": 2.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Louisville vs Kentucky"
   },
@@ -6477,7 +6503,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -15.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -6496,9 +6522,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -14.5,
-    "margin_low": -16.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "LSU vs Arkansas"
   },
@@ -6509,7 +6535,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 38.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -6529,8 +6555,8 @@
      }
     },
     "margin_high": null,
-    "margin_low": 37.5,
-    "source": "kalshi"
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Louisiana Tech vs Georgia Southern"
   },
@@ -6560,9 +6586,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -2.5,
-    "margin_low": -3.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "UMass vs Bowling Green"
   },
@@ -6723,7 +6749,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 45.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -6742,9 +6768,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 45.5,
-    "margin_low": 42.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Michigan vs Ohio St."
   },
@@ -6849,9 +6875,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -9.5,
-    "margin_low": -10.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Marshall vs Louisiana-Monroe"
   },
@@ -7031,9 +7057,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -3.5,
-    "margin_low": -4.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Michigan St. vs Rutgers"
   },
@@ -7213,9 +7239,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -1.5,
-    "margin_low": -2.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Navy vs Charlotte"
   },
@@ -7376,7 +7402,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 29.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -7395,9 +7421,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 30.5,
-    "margin_low": 27.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "NC St. vs North Carolina"
   },
@@ -7558,7 +7584,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -35.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": true,
@@ -7577,9 +7603,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -33.5,
-    "margin_low": -35.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Notre Dame vs Syracuse"
   },
@@ -7590,7 +7616,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 20.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -7609,9 +7635,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 20.5,
-    "margin_low": 17.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Nevada vs UNLV"
   },
@@ -7641,9 +7667,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 14.5,
-    "margin_low": 13.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "New Mexico St. vs Middle Tennessee"
   },
@@ -7823,9 +7849,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -2.5,
-    "margin_low": -3.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Oklahoma vs Missouri"
   },
@@ -7911,7 +7937,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": true,
-    "home_margin": null,
+    "home_margin": -28.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -7930,9 +7956,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -26.5,
-    "margin_low": -29.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Oregon St. vs Fresno St."
   },
@@ -8093,7 +8119,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 24.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -8113,8 +8139,8 @@
      }
     },
     "margin_high": null,
-    "margin_low": 20.5,
-    "source": "kalshi"
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Pittsburgh vs California"
   },
@@ -8275,7 +8301,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -1.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -8294,9 +8320,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 1.5,
-    "margin_low": -1.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Penn St. vs Maryland"
   },
@@ -8457,7 +8483,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 27.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": true,
@@ -8476,9 +8502,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 27.5,
-    "margin_low": 24.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Purdue vs Indiana"
   },
@@ -8636,6 +8662,32 @@
    },
    "home_team": "Hawai'i",
    "kickoff": "2026-11-28T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Sacramento St. vs Hawai'i"
   },
   "KXNCAAFSPREAD-26NOV28SCARCLEM": {
@@ -8814,9 +8866,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 4.5,
-    "margin_low": 3.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "South Carolina vs Clemson"
   },
@@ -8996,9 +9048,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 6.5,
-    "margin_low": 5.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "San Diego St. vs Washington St."
   },
@@ -9009,7 +9061,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 12.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -9028,9 +9080,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 13.5,
-    "margin_low": 11.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Sam Houston vs Florida International"
   },
@@ -9191,7 +9243,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 1.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -9210,9 +9262,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 1.5,
-    "margin_low": -1.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "SMU vs Stanford"
   },
@@ -9392,9 +9444,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -13.5,
-    "margin_low": -14.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Tennessee vs Vanderbilt"
   },
@@ -9424,9 +9476,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 14.5,
-    "margin_low": 13.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Troy vs Arkansas St."
   },
@@ -9531,9 +9583,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 10.5,
-    "margin_low": 9.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Tulane vs South Florida"
   },
@@ -9713,9 +9765,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 6.5,
-    "margin_low": 5.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Texas St. vs Utah St."
   },
@@ -9876,7 +9928,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 15.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -9895,9 +9947,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 16.5,
-    "margin_low": 14.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "UAB vs North Texas"
   },
@@ -10058,7 +10110,7 @@
    "result": {
     "decision_correct": false,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 19.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": false,
@@ -10077,9 +10129,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 19.5,
-    "margin_low": 16.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "UCF vs Colorado"
   },
@@ -10109,9 +10161,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -1.5,
-    "margin_low": -2.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Louisiana vs Georgia St."
   },
@@ -10272,7 +10324,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -35.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -10291,9 +10343,9 @@
       "final_correct": false
      }
     },
-    "margin_high": -33.5,
-    "margin_low": -36.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "USC vs UCLA"
   },
@@ -10473,9 +10525,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -16.5,
-    "margin_low": -17.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Southern Miss vs Old Dominion"
   },
@@ -10655,9 +10707,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 7.5,
-    "margin_low": 6.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "UTEP vs Northern Illinois"
   },
@@ -10818,7 +10870,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -24.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -10837,9 +10889,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -23.5,
-    "margin_low": -26.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Virginia vs Virginia Tech"
   },
@@ -11019,9 +11071,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -5.5,
-    "margin_low": -6.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Washington vs Oregon"
   }
