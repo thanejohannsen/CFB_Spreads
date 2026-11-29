@@ -3,18 +3,18 @@
   "KXNCAAFSPREAD-26DEC04LTGASO": {
    "away_team": "Louisiana Tech",
    "decision": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 340,
-    "fraction_traded": 0.069,
+    "dollar_volume": 4972,
+    "fraction_traded": 0.138,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 8151,
-    "open_interest": 109,
+    "minutes_before_kickoff": 7930,
+    "open_interest": 1056,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
@@ -22,7 +22,7 @@
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 1 usable strikes of 29.",
+     "reason": "Insufficient market: only 3 usable strikes of 29.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -46,7 +46,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 1 usable strikes of 29.",
+      "reason": "Insufficient market: only 3 usable strikes of 29.",
       "side": null,
       "team": null
      },
@@ -57,7 +57,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 1 usable strikes of 29.",
+      "reason": "Insufficient market: only 3 usable strikes of 29.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -78,18 +78,18 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 340,
-    "fraction_traded": 0.069,
+    "dollar_volume": 4972,
+    "fraction_traded": 0.138,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 8151,
-    "open_interest": 109,
+    "minutes_before_kickoff": 7930,
+    "open_interest": 1056,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
@@ -97,7 +97,7 @@
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 1 usable strikes of 29.",
+     "reason": "Insufficient market: only 3 usable strikes of 29.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -121,7 +121,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 1 usable strikes of 29.",
+      "reason": "Insufficient market: only 3 usable strikes of 29.",
       "side": null,
       "team": null
      },
@@ -132,7 +132,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 1 usable strikes of 29.",
+      "reason": "Insufficient market: only 3 usable strikes of 29.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -159,26 +159,26 @@
   "KXNCAAFSPREAD-26DEC04SDSUBSU": {
    "away_team": "San Diego St.",
    "decision": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 43,
-    "fraction_traded": 0.219,
+    "dollar_volume": 95,
+    "fraction_traded": 0.344,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 8151,
-    "open_interest": 54,
+    "minutes_before_kickoff": 8290,
+    "open_interest": 107,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
      "estimate": null,
-     "line": 0.0,
+     "line": 16.5,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 3 usable strikes of 32.",
+     "reason": "Insufficient market: only 5 usable strikes of 32.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -188,7 +188,7 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
       "reason": "Insufficient market: no comparable moneyline.",
@@ -199,10 +199,10 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "reason": "Insufficient market: only 5 usable strikes of 32.",
       "side": null,
       "team": null
      },
@@ -210,50 +210,50 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "reason": "Insufficient market: only 5 usable strikes of 32.",
       "side": null,
       "strategy_version": "v2",
       "team": null
      },
      "sp_plus": {
-      "confidence": "no-play",
-      "edge": 0.0,
+      "confidence": "strong",
+      "edge": 4.5,
       "estimate": 21.0,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
-      "side": null,
-      "team": null
+      "reason": "Estimate Boise St. -21.0; line is Boise St. -16.5. Edge 4.5 pts. Take Boise St. -16.5.",
+      "side": "home",
+      "team": "Boise St."
      }
     },
     "tier": "D",
-    "vegas_home_favored_by": null
+    "vegas_home_favored_by": 16.5
    },
    "final": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 43,
-    "fraction_traded": 0.219,
+    "dollar_volume": 95,
+    "fraction_traded": 0.344,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 8151,
-    "open_interest": 54,
+    "minutes_before_kickoff": 8290,
+    "open_interest": 107,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
      "estimate": null,
-     "line": 0.0,
+     "line": 16.5,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 3 usable strikes of 32.",
+     "reason": "Insufficient market: only 5 usable strikes of 32.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -263,7 +263,7 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
       "reason": "Insufficient market: no comparable moneyline.",
@@ -274,10 +274,10 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "reason": "Insufficient market: only 5 usable strikes of 32.",
       "side": null,
       "team": null
      },
@@ -285,56 +285,56 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 3 usable strikes of 32.",
+      "reason": "Insufficient market: only 5 usable strikes of 32.",
       "side": null,
       "strategy_version": "v2",
       "team": null
      },
      "sp_plus": {
-      "confidence": "no-play",
-      "edge": 0.0,
+      "confidence": "strong",
+      "edge": 4.5,
       "estimate": 21.0,
-      "line": 0.0,
+      "line": 16.5,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
-      "side": null,
-      "team": null
+      "reason": "Estimate Boise St. -21.0; line is Boise St. -16.5. Edge 4.5 pts. Take Boise St. -16.5.",
+      "side": "home",
+      "team": "Boise St."
      }
     },
     "tier": "D",
-    "vegas_home_favored_by": null
+    "vegas_home_favored_by": 16.5
    },
    "home_team": "Boise St.",
-   "kickoff": "2026-12-04T19:00:00+00:00",
+   "kickoff": "2026-12-05T01:00:00+00:00",
    "title": "San Diego St. vs Boise St."
   },
   "KXNCAAFSPREAD-26DEC05TEXUGA": {
    "away_team": "Texas",
    "decision": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
-    "band": 5.97,
-    "blended_margin": 10.24,
-    "dollar_volume": 26178,
-    "fraction_traded": 0.355,
-    "implied_margin": 10.24,
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": 0.86,
+    "blended_margin": 9.5,
+    "dollar_volume": 80195,
+    "fraction_traded": 0.452,
+    "implied_margin": 9.5,
     "kalshi_weight": 1.0,
-    "margin_high": 15.47,
-    "margin_low": 9.5,
-    "master_margin": 9.46,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 7017,
+    "margin_high": 9.95,
+    "margin_low": 9.09,
+    "master_margin": 9.38,
+    "minutes_before_kickoff": 9370,
+    "open_interest": 13845,
     "pick": {
-     "confidence": "no-signal",
+     "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 9.46,
+     "estimate": 9.38,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: 6.0pt uncertainty band.",
+     "reason": "No Vegas line available - enter one to grade this game.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -343,7 +343,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.45,
+      "estimate": 9.35,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -354,7 +354,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 10.24,
+      "estimate": 9.5,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -363,13 +363,13 @@
       "team": null
      },
      "master": {
-      "confidence": "no-signal",
+      "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.46,
+      "estimate": 9.38,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: 6.0pt uncertainty band.",
+      "reason": "No Vegas line available - enter one to grade this game.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -386,30 +386,30 @@
       "team": null
      }
     },
-    "tier": "D",
+    "tier": "B",
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
-    "band": 5.97,
-    "blended_margin": 10.24,
-    "dollar_volume": 26178,
-    "fraction_traded": 0.355,
-    "implied_margin": 10.24,
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": 0.86,
+    "blended_margin": 9.5,
+    "dollar_volume": 80195,
+    "fraction_traded": 0.452,
+    "implied_margin": 9.5,
     "kalshi_weight": 1.0,
-    "margin_high": 15.47,
-    "margin_low": 9.5,
-    "master_margin": 9.46,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 7017,
+    "margin_high": 9.95,
+    "margin_low": 9.09,
+    "master_margin": 9.38,
+    "minutes_before_kickoff": 9370,
+    "open_interest": 13845,
     "pick": {
-     "confidence": "no-signal",
+     "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 9.46,
+     "estimate": 9.38,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: 6.0pt uncertainty band.",
+     "reason": "No Vegas line available - enter one to grade this game.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -418,7 +418,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.45,
+      "estimate": 9.35,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -429,7 +429,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 10.24,
+      "estimate": 9.5,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -438,13 +438,13 @@
       "team": null
      },
      "master": {
-      "confidence": "no-signal",
+      "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.46,
+      "estimate": 9.38,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: 6.0pt uncertainty band.",
+      "reason": "No Vegas line available - enter one to grade this game.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -461,7 +461,7 @@
       "team": null
      }
     },
-    "tier": "D",
+    "tier": "B",
     "vegas_home_favored_by": null
    },
    "home_team": "Georgia",
@@ -471,18 +471,18 @@
   "KXNCAAFSPREAD-26DEC05TOLBUFF": {
    "away_team": "Toledo",
    "decision": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 506,
+    "dollar_volume": 703,
     "fraction_traded": 0.097,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 221,
+    "minutes_before_kickoff": 9250,
+    "open_interest": 223,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
@@ -490,7 +490,7 @@
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 2 usable strikes of 31.",
+     "reason": "Insufficient market: only 3 usable strikes of 31.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -514,7 +514,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
       "side": null,
       "team": null
      },
@@ -525,7 +525,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -533,7 +533,7 @@
      "sp_plus": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -10.4,
+      "estimate": -12.9,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -546,18 +546,18 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
+    "at": "2026-11-29T06:50:23.094658+00:00",
     "band": null,
     "blended_margin": null,
-    "dollar_volume": 506,
+    "dollar_volume": 703,
     "fraction_traded": 0.097,
     "implied_margin": null,
     "kalshi_weight": 1.0,
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 221,
+    "minutes_before_kickoff": 9250,
+    "open_interest": 223,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
@@ -565,7 +565,7 @@
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: only 2 usable strikes of 31.",
+     "reason": "Insufficient market: only 3 usable strikes of 31.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -589,7 +589,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
       "side": null,
       "team": null
      },
@@ -600,7 +600,7 @@
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: only 2 usable strikes of 31.",
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -608,7 +608,7 @@
      "sp_plus": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -10.4,
+      "estimate": -12.9,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -621,32 +621,188 @@
     "vegas_home_favored_by": null
    },
    "home_team": "Buffalo",
-   "kickoff": "2026-12-05T19:00:00+00:00",
+   "kickoff": "2026-12-05T17:00:00+00:00",
    "title": "Toledo vs Buffalo"
+  },
+  "KXNCAAFSPREAD-26DEC05UNTUTSA": {
+   "away_team": "North Texas",
+   "decision": {
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 150,
+    "fraction_traded": 0.065,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9370,
+    "open_interest": 57,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 3 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 3.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": null,
+    "blended_margin": null,
+    "dollar_volume": 150,
+    "fraction_traded": 0.065,
+    "implied_margin": null,
+    "kalshi_weight": 1.0,
+    "margin_high": null,
+    "margin_low": null,
+    "master_margin": null,
+    "minutes_before_kickoff": 9370,
+    "open_interest": 57,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": null,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: only 3 usable strikes of 31.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: no comparable moneyline.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": null,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: only 3 usable strikes of 31.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 3.4,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "UTSA",
+   "kickoff": "2026-12-05T19:00:00+00:00",
+   "title": "North Texas vs UTSA"
   },
   "KXNCAAFSPREAD-26DEC05WAKEMIA": {
    "away_team": "Wake Forest",
    "decision": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
-    "band": 0.27,
-    "blended_margin": 2.94,
-    "dollar_volume": 1245,
-    "fraction_traded": 0.172,
-    "implied_margin": 2.94,
-    "kalshi_weight": 1.0,
-    "margin_high": 3.1,
-    "margin_low": 2.83,
-    "master_margin": 2.94,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 2296,
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": 0.25,
+    "blended_margin": 3.15,
+    "dollar_volume": 2721,
+    "fraction_traded": 0.379,
+    "implied_margin": 3.15,
+    "kalshi_weight": 0.993,
+    "margin_high": 3.25,
+    "margin_low": 2.99,
+    "master_margin": 3.15,
+    "minutes_before_kickoff": 9250,
+    "open_interest": 5256,
     "pick": {
      "confidence": "no-play",
-     "edge": 0.0,
-     "estimate": 2.94,
-     "line": 0.0,
-     "p_cover": null,
-     "p_push": 0.0,
-     "reason": "No Vegas line available - enter one to grade this game.",
+     "edge": 0.1489499999999997,
+     "estimate": 3.1489499999999997,
+     "line": 3.0,
+     "p_cover": 0.4892824277345732,
+     "p_push": 0.030522712447720757,
+     "reason": "Line sits inside the market's own 0.3pt uncertainty band (+3.0 to +3.2); no edge worth acting on.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -656,7 +812,7 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 3.0,
       "p_cover": null,
       "p_push": 0.0,
       "reason": "Insufficient market: no comparable moneyline.",
@@ -665,63 +821,63 @@
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 2.94,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
+      "edge": 0.1499999999999999,
+      "estimate": 3.15,
+      "line": 3.0,
+      "p_cover": 0.48931447450557936,
+      "p_push": 0.03052267674989456,
+      "reason": "Market and line agree to within 0.1 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "master": {
       "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 2.94,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
+      "edge": 0.1489499999999997,
+      "estimate": 3.1489499999999997,
+      "line": 3.0,
+      "p_cover": 0.4892824277345732,
+      "p_push": 0.030522712447720757,
+      "reason": "Line sits inside the market's own 0.3pt uncertainty band (+3.0 to +3.2); no edge worth acting on.",
       "side": null,
       "strategy_version": "v2",
       "team": null
      },
      "sp_plus": {
-      "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 4.3,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
-      "side": null,
-      "team": null
+      "confidence": "lean",
+      "edge": -1.2,
+      "estimate": 1.8,
+      "line": 3.0,
+      "p_cover": 0.5213612948193858,
+      "p_push": 0.030362038079823128,
+      "reason": "Estimate Miami (FL) -1.8; line is Miami (FL) -3.0. At that number the market gives Wake Forest a 52% chance to cover. Edge 1.2 pts. Take Wake Forest +3.0.",
+      "side": "away",
+      "team": "Wake Forest"
      }
     },
-    "tier": "C",
-    "vegas_home_favored_by": null
+    "tier": "B",
+    "vegas_home_favored_by": 3.0
    },
    "final": {
-    "at": "2026-11-29T03:09:24.810587+00:00",
-    "band": 0.27,
-    "blended_margin": 2.94,
-    "dollar_volume": 1245,
-    "fraction_traded": 0.172,
-    "implied_margin": 2.94,
-    "kalshi_weight": 1.0,
-    "margin_high": 3.1,
-    "margin_low": 2.83,
-    "master_margin": 2.94,
-    "minutes_before_kickoff": 9591,
-    "open_interest": 2296,
+    "at": "2026-11-29T06:50:23.094658+00:00",
+    "band": 0.25,
+    "blended_margin": 3.15,
+    "dollar_volume": 2721,
+    "fraction_traded": 0.379,
+    "implied_margin": 3.15,
+    "kalshi_weight": 0.993,
+    "margin_high": 3.25,
+    "margin_low": 2.99,
+    "master_margin": 3.15,
+    "minutes_before_kickoff": 9250,
+    "open_interest": 5256,
     "pick": {
      "confidence": "no-play",
-     "edge": 0.0,
-     "estimate": 2.94,
-     "line": 0.0,
-     "p_cover": null,
-     "p_push": 0.0,
-     "reason": "No Vegas line available - enter one to grade this game.",
+     "edge": 0.1489499999999997,
+     "estimate": 3.1489499999999997,
+     "line": 3.0,
+     "p_cover": 0.4892824277345732,
+     "p_push": 0.030522712447720757,
+     "reason": "Line sits inside the market's own 0.3pt uncertainty band (+3.0 to +3.2); no edge worth acting on.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -731,7 +887,7 @@
       "confidence": "no-signal",
       "edge": 0.0,
       "estimate": null,
-      "line": 0.0,
+      "line": 3.0,
       "p_cover": null,
       "p_push": 0.0,
       "reason": "Insufficient market: no comparable moneyline.",
@@ -740,44 +896,44 @@
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 2.94,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
+      "edge": 0.1499999999999999,
+      "estimate": 3.15,
+      "line": 3.0,
+      "p_cover": 0.48931447450557936,
+      "p_push": 0.03052267674989456,
+      "reason": "Market and line agree to within 0.1 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "master": {
       "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 2.94,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
+      "edge": 0.1489499999999997,
+      "estimate": 3.1489499999999997,
+      "line": 3.0,
+      "p_cover": 0.4892824277345732,
+      "p_push": 0.030522712447720757,
+      "reason": "Line sits inside the market's own 0.3pt uncertainty band (+3.0 to +3.2); no edge worth acting on.",
       "side": null,
       "strategy_version": "v2",
       "team": null
      },
      "sp_plus": {
-      "confidence": "no-play",
-      "edge": 0.0,
-      "estimate": 4.3,
-      "line": 0.0,
-      "p_cover": null,
-      "p_push": 0.0,
-      "reason": "No Vegas line available - enter one to grade this game.",
-      "side": null,
-      "team": null
+      "confidence": "lean",
+      "edge": -1.2,
+      "estimate": 1.8,
+      "line": 3.0,
+      "p_cover": 0.5213612948193858,
+      "p_push": 0.030362038079823128,
+      "reason": "Estimate Miami (FL) -1.8; line is Miami (FL) -3.0. At that number the market gives Wake Forest a 52% chance to cover. Edge 1.2 pts. Take Wake Forest +3.0.",
+      "side": "away",
+      "team": "Wake Forest"
      }
     },
-    "tier": "C",
-    "vegas_home_favored_by": null
+    "tier": "B",
+    "vegas_home_favored_by": 3.0
    },
    "home_team": "Miami (FL)",
-   "kickoff": "2026-12-05T19:00:00+00:00",
+   "kickoff": "2026-12-05T17:00:00+00:00",
    "title": "Wake Forest vs Miami (FL)"
   },
   "KXNCAAFSPREAD-26NOV24KENTEMU": {
@@ -3728,6 +3884,32 @@
    },
    "home_team": "Arizona",
    "kickoff": "2026-11-29T02:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 21.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 21.5,
+    "margin_low": 20.5,
+    "source": "kalshi"
+   },
    "title": "Arizona St. vs Arizona"
   },
   "KXNCAAFSPREAD-26NOV28AUBALA": {
@@ -3884,6 +4066,32 @@
    },
    "home_team": "Alabama",
    "kickoff": "2026-11-29T00:30:00+00:00",
+   "result": {
+    "decision_correct": true,
+    "final_correct": null,
+    "home_margin": -7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": true,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": true,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": -6.5,
+    "margin_low": -7.5,
+    "source": "kalshi"
+   },
    "title": "Auburn vs Alabama"
   },
   "KXNCAAFSPREAD-26NOV28BAYHOU": {
@@ -3965,6 +4173,32 @@
    },
    "home_team": "Houston",
    "kickoff": "2026-11-29T02:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": false
+     }
+    },
+    "margin_high": 3.5,
+    "margin_low": 2.5,
+    "source": "kalshi"
+   },
    "title": "Baylor vs Houston"
   },
   "KXNCAAFSPREAD-26NOV28BCMIA": {
@@ -4153,6 +4387,32 @@
    "away_team": "Boise St.",
    "home_team": "Colorado St.",
    "kickoff": "2026-11-28T23:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -21.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -20.5,
+    "margin_low": -21.5,
+    "source": "kalshi"
+   },
    "title": "Boise St. vs Colorado St."
   },
   "KXNCAAFSPREAD-26NOV28CCARJMU": {
@@ -5165,6 +5425,32 @@
    "away_team": "Incarnate Word",
    "home_team": "Montana",
    "kickoff": "2026-11-29T01:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 16.5,
+    "margin_low": 12.5,
+    "source": "kalshi"
+   },
    "title": "Incarnate Word vs Montana"
   },
   "KXNCAAFSPREAD-26NOV28JVSTDEL": {
@@ -5642,6 +5928,32 @@
    },
    "home_team": "Oklahoma St.",
    "kickoff": "2026-11-28T23:15:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 2.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": true,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 2.5,
+    "margin_low": 1.5,
+    "source": "kalshi"
+   },
    "title": "Kansas vs Oklahoma St."
   },
   "KXNCAAFSPREAD-26NOV28LIBMOSU": {
@@ -7275,6 +7587,32 @@
    "away_team": "Nevada",
    "home_team": "UNLV",
    "kickoff": "2026-11-29T02:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 20.5,
+    "margin_low": 17.5,
+    "source": "kalshi"
+   },
    "title": "Nevada vs UNLV"
   },
   "KXNCAAFSPREAD-26NOV28NMSUMTU": {
@@ -7570,6 +7908,32 @@
    },
    "home_team": "Fresno St.",
    "kickoff": "2026-11-29T03:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": true,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -26.5,
+    "margin_low": -29.5,
+    "source": "kalshi"
+   },
    "title": "Oregon St. vs Fresno St."
   },
   "KXNCAAFSPREAD-26NOV28PITTCAL": {
@@ -7726,6 +8090,32 @@
    },
    "home_team": "California",
    "kickoff": "2026-11-29T00:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": null,
+    "margin_low": 20.5,
+    "source": "kalshi"
+   },
    "title": "Pittsburgh vs California"
   },
   "KXNCAAFSPREAD-26NOV28PSUMD": {
@@ -8064,6 +8454,32 @@
    },
    "home_team": "Indiana",
    "kickoff": "2026-11-29T00:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": true,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 27.5,
+    "margin_low": 24.5,
+    "source": "kalshi"
+   },
    "title": "Purdue vs Indiana"
   },
   "KXNCAAFSPREAD-26NOV28SACHAW": {
@@ -8219,7 +8635,7 @@
     "vegas_home_favored_by": 13.5
    },
    "home_team": "Hawai'i",
-   "kickoff": "2026-11-29T04:00:00+00:00",
+   "kickoff": "2026-11-28T19:00:00+00:00",
    "title": "Sacramento St. vs Hawai'i"
   },
   "KXNCAAFSPREAD-26NOV28SCARCLEM": {
@@ -8558,6 +8974,32 @@
    },
    "home_team": "Washington St.",
    "kickoff": "2026-11-28T23:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 6.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 6.5,
+    "margin_low": 5.5,
+    "source": "kalshi"
+   },
    "title": "San Diego St. vs Washington St."
   },
   "KXNCAAFSPREAD-26NOV28SHSUFIU": {
@@ -8928,6 +9370,32 @@
    },
    "home_team": "Vanderbilt",
    "kickoff": "2026-11-29T00:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -14.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -13.5,
+    "margin_low": -14.5,
+    "source": "kalshi"
+   },
    "title": "Tennessee vs Vanderbilt"
   },
   "KXNCAAFSPREAD-26NOV28TROYARST": {
@@ -9223,6 +9691,32 @@
    },
    "home_team": "Utah St.",
    "kickoff": "2026-11-29T02:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 6.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": false,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 6.5,
+    "margin_low": 5.5,
+    "source": "kalshi"
+   },
    "title": "Texas St. vs Utah St."
   },
   "KXNCAAFSPREAD-26NOV28UABUNT": {
@@ -10503,6 +10997,32 @@
    },
    "home_team": "Oregon",
    "kickoff": "2026-11-29T00:30:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -6.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -5.5,
+    "margin_low": -6.5,
+    "source": "kalshi"
+   },
    "title": "Washington vs Oregon"
   }
  },

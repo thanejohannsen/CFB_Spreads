@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:09:24.835401+00:00",
+ "generated_at": "2026-11-29T06:50:25.918000+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -587,53 +587,53 @@
   {
    "week_key": "2026-11-28",
    "decision": {
-    "wins": 0,
+    "wins": 1,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 3,
+    "pct": 0.3333
    },
    "final": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0,
-    "total": 2,
+    "total": 3,
     "pct": 1.0
    },
    "records": {
     "headline": {
-     "wins": 2,
+     "wins": 3,
      "losses": 0,
-     "total": 2,
+     "total": 3,
      "pct": 1.0
     },
     "thursday_all": {
-     "wins": 0,
+     "wins": 1,
      "losses": 2,
-     "total": 2,
-     "pct": 0.0
+     "total": 3,
+     "pct": 0.3333
     },
     "lens_kalshi_ml": {
-     "wins": 4,
-     "losses": 3,
-     "total": 7,
-     "pct": 0.5714
+     "wins": 5,
+     "losses": 4,
+     "total": 9,
+     "pct": 0.5556
     },
     "lens_kalshi_ml_final": {
-     "wins": 6,
-     "losses": 2,
-     "total": 8,
-     "pct": 0.75
+     "wins": 8,
+     "losses": 3,
+     "total": 11,
+     "pct": 0.7273
     },
     "lens_kalshi_spread": {
-     "wins": 0,
+     "wins": 2,
      "losses": 2,
-     "total": 2,
-     "pct": 0.0
+     "total": 4,
+     "pct": 0.5
     },
     "lens_sp_plus": {
-     "wins": 12,
-     "losses": 20,
-     "total": 32,
-     "pct": 0.375
+     "wins": 16,
+     "losses": 25,
+     "total": 41,
+     "pct": 0.3902
     }
    }
   }
@@ -641,68 +641,68 @@
  "last_week": {
   "week_key": "2026-11-28",
   "decision": {
-   "wins": 0,
+   "wins": 1,
    "losses": 2,
-   "total": 2,
-   "pct": 0.0
+   "total": 3,
+   "pct": 0.3333
   },
   "final": {
-   "wins": 2,
+   "wins": 3,
    "losses": 0,
-   "total": 2,
+   "total": 3,
    "pct": 1.0
   },
   "records": {
    "headline": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0,
-    "total": 2,
+    "total": 3,
     "pct": 1.0
    },
    "thursday_all": {
-    "wins": 0,
+    "wins": 1,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 3,
+    "pct": 0.3333
    },
    "lens_kalshi_ml": {
-    "wins": 4,
-    "losses": 3,
-    "total": 7,
-    "pct": 0.5714
+    "wins": 5,
+    "losses": 4,
+    "total": 9,
+    "pct": 0.5556
    },
    "lens_kalshi_ml_final": {
-    "wins": 6,
-    "losses": 2,
-    "total": 8,
-    "pct": 0.75
+    "wins": 8,
+    "losses": 3,
+    "total": 11,
+    "pct": 0.7273
    },
    "lens_kalshi_spread": {
-    "wins": 0,
+    "wins": 2,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 4,
+    "pct": 0.5
    },
    "lens_sp_plus": {
-    "wins": 12,
-    "losses": 20,
-    "total": 32,
-    "pct": 0.375
+    "wins": 16,
+    "losses": 25,
+    "total": 41,
+    "pct": 0.3902
    }
   }
  },
  "season": {
   "decision": {
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
-   "total": 14,
-   "pct": 0.6429
+   "total": 15,
+   "pct": 0.6667
   },
   "final": {
-   "wins": 28,
+   "wins": 29,
    "losses": 22,
-   "total": 50,
-   "pct": 0.56
+   "total": 51,
+   "pct": 0.5686
   }
  },
  "records": [
@@ -716,21 +716,21 @@
     "v2"
    ],
    "season": {
-    "wins": 27,
+    "wins": 28,
     "losses": 20,
-    "total": 47,
-    "pct": 0.5745
+    "total": 48,
+    "pct": 0.5833
    },
    "superseded": 3,
    "open": {
     "live": 0,
-    "pending": 1,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0,
-    "total": 2,
+    "total": 3,
     "pct": 1.0
    }
   },
@@ -744,22 +744,22 @@
     "v2"
    ],
    "season": {
-    "wins": 8,
+    "wins": 9,
     "losses": 5,
-    "total": 13,
-    "pct": 0.6154
+    "total": 14,
+    "pct": 0.6429
    },
    "superseded": 1,
    "open": {
     "live": 0,
-    "pending": 1,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 0,
+    "wins": 1,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 3,
+    "pct": 0.3333
    }
   },
   {
@@ -772,22 +772,22 @@
     "v2"
    ],
    "season": {
-    "wins": 35,
-    "losses": 24,
-    "total": 59,
-    "pct": 0.5932
+    "wins": 36,
+    "losses": 25,
+    "total": 61,
+    "pct": 0.5902
    },
    "superseded": 12,
    "open": {
     "live": 0,
-    "pending": 2,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 4,
-    "losses": 3,
-    "total": 7,
-    "pct": 0.5714
+    "wins": 5,
+    "losses": 4,
+    "total": 9,
+    "pct": 0.5556
    }
   },
   {
@@ -800,22 +800,22 @@
     "v2"
    ],
    "season": {
-    "wins": 38,
-    "losses": 40,
-    "total": 78,
-    "pct": 0.4872
+    "wins": 40,
+    "losses": 41,
+    "total": 81,
+    "pct": 0.4938
    },
    "superseded": 18,
    "open": {
     "live": 0,
-    "pending": 3,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 6,
-    "losses": 2,
-    "total": 8,
-    "pct": 0.75
+    "wins": 8,
+    "losses": 3,
+    "total": 11,
+    "pct": 0.7273
    }
   },
   {
@@ -826,22 +826,22 @@
    "tiers": null,
    "versions": null,
    "season": {
-    "wins": 12,
+    "wins": 14,
     "losses": 7,
-    "total": 19,
-    "pct": 0.6316
+    "total": 21,
+    "pct": 0.6667
    },
    "superseded": 0,
    "open": {
     "live": 0,
-    "pending": 2,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 0,
+    "wins": 2,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 4,
+    "pct": 0.5
    }
   },
   {
@@ -852,22 +852,22 @@
    "tiers": null,
    "versions": null,
    "season": {
-    "wins": 207,
-    "losses": 210,
-    "total": 417,
-    "pct": 0.4964
+    "wins": 211,
+    "losses": 215,
+    "total": 426,
+    "pct": 0.4953
    },
    "superseded": 0,
    "open": {
-    "live": 0,
-    "pending": 10,
-    "awaiting": 0
+    "live": 2,
+    "pending": 0,
+    "awaiting": 1
    },
    "last_week": {
-    "wins": 12,
-    "losses": 20,
-    "total": 32,
-    "pct": 0.375
+    "wins": 16,
+    "losses": 25,
+    "total": 41,
+    "pct": 0.3902
    }
   }
  ],
@@ -876,64 +876,64 @@
    "key": "master",
    "label": "Master",
    "season": {
-    "wins": 9,
+    "wins": 10,
     "losses": 5,
-    "total": 14,
-    "pct": 0.6429
+    "total": 15,
+    "pct": 0.6667
    },
    "last_week": {
-    "wins": 0,
+    "wins": 1,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 3,
+    "pct": 0.3333
    }
   },
   {
    "key": "kalshi_spread",
    "label": "Kalshi Spread vs Vegas Spread",
    "season": {
-    "wins": 12,
+    "wins": 14,
     "losses": 7,
-    "total": 19,
-    "pct": 0.6316
+    "total": 21,
+    "pct": 0.6667
    },
    "last_week": {
-    "wins": 0,
+    "wins": 2,
     "losses": 2,
-    "total": 2,
-    "pct": 0.0
+    "total": 4,
+    "pct": 0.5
    }
   },
   {
    "key": "kalshi_ml",
    "label": "Kalshi ML vs Spread",
    "season": {
-    "wins": 43,
-    "losses": 28,
-    "total": 71,
-    "pct": 0.6056
+    "wins": 44,
+    "losses": 29,
+    "total": 73,
+    "pct": 0.6027
    },
    "last_week": {
-    "wins": 4,
-    "losses": 3,
-    "total": 7,
-    "pct": 0.5714
+    "wins": 5,
+    "losses": 4,
+    "total": 9,
+    "pct": 0.5556
    }
   },
   {
    "key": "sp_plus",
    "label": "SP+ vs Vegas Spread",
    "season": {
-    "wins": 207,
-    "losses": 210,
-    "total": 417,
-    "pct": 0.4964
+    "wins": 211,
+    "losses": 215,
+    "total": 426,
+    "pct": 0.4953
    },
    "last_week": {
-    "wins": 12,
-    "losses": 20,
-    "total": 32,
-    "pct": 0.375
+    "wins": 16,
+    "losses": 25,
+    "total": 41,
+    "pct": 0.3902
    }
   }
  ],
@@ -943,9 +943,9 @@
  ],
  "by_tier": {
   "A": {
-   "wins": 3,
+   "wins": 4,
    "losses": 0,
-   "total": 3,
+   "total": 4,
    "pct": 1.0
   },
   "B": {
@@ -981,10 +981,10 @@
    "pct": null
   },
   "1-3pts": {
-   "wins": 9,
+   "wins": 10,
    "losses": 5,
-   "total": 14,
-   "pct": 0.6429
+   "total": 15,
+   "pct": 0.6667
   },
   ">3pts": {
    "wins": 0,
@@ -995,10 +995,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 509,
-  "same_pick": 467,
-  "same_pick_total": 509
+  "samples": 518,
+  "same_pick": 475,
+  "same_pick_total": 518
  },
- "graded_games": 872,
+ "graded_games": 886,
  "ungraded": null
 }
