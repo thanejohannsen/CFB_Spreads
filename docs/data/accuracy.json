@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:23:53.706839+00:00",
+ "generated_at": "2026-12-03T01:41:07.846595+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -723,7 +723,7 @@
    },
    "superseded": 3,
    "open": {
-    "live": 1,
+    "live": 0,
     "pending": 0,
     "awaiting": 0
    },
@@ -751,7 +751,7 @@
    },
    "superseded": 1,
    "open": {
-    "live": 1,
+    "live": 0,
     "pending": 0,
     "awaiting": 0
    },
@@ -833,7 +833,7 @@
    },
    "superseded": 0,
    "open": {
-    "live": 1,
+    "live": 0,
     "pending": 0,
     "awaiting": 0
    },
@@ -859,7 +859,7 @@
    },
    "superseded": 0,
    "open": {
-    "live": 7,
+    "live": 8,
     "pending": 0,
     "awaiting": 0
    },
