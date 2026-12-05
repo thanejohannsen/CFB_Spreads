@@ -1064,6 +1064,32 @@
    },
    "home_team": "Prairie View A&M",
    "kickoff": "2026-12-05T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 5.5,
+    "margin_low": 1.5,
+    "source": "kalshi"
+   },
    "title": "Alabama A&M vs Prairie View A&M"
   },
   "KXNCAAFSPREAD-26DEC05HARVMTST": {
@@ -1220,6 +1246,32 @@
    },
    "home_team": "Montana St.",
    "kickoff": "2026-12-05T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 32.5,
+    "margin_low": 28.5,
+    "source": "kalshi"
+   },
    "title": "Harvard vs Montana St."
   },
   "KXNCAAFSPREAD-26DEC05INDUCLA": {
@@ -1300,26 +1352,26 @@
     "vegas_home_favored_by": -14.0
    },
    "final": {
-    "at": "2026-12-05T22:37:19.363543+00:00",
-    "band": 0.1,
-    "blended_margin": -14.1,
-    "dollar_volume": 1942811,
+    "at": "2026-12-05T23:52:03.177387+00:00",
+    "band": 0.14,
+    "blended_margin": -14.07,
+    "dollar_volume": 2239055,
     "fraction_traded": 1.0,
-    "implied_margin": -14.1,
+    "implied_margin": -14.07,
     "kalshi_weight": 0.996,
-    "margin_high": -14.05,
-    "margin_low": -14.15,
-    "master_margin": -14.16,
-    "minutes_before_kickoff": 143,
-    "open_interest": 1092701,
+    "margin_high": -14.0,
+    "margin_low": -14.14,
+    "master_margin": -14.09,
+    "minutes_before_kickoff": 68,
+    "open_interest": 1340630,
     "pick": {
      "confidence": "no-play",
-     "edge": -0.15929600000000121,
-     "estimate": -14.159296000000001,
+     "edge": -0.08960400000000135,
+     "estimate": -14.089604000000001,
      "line": -14.0,
-     "p_cover": 0.48984003974641577,
-     "p_push": 0.02981306609360257,
-     "reason": "Market and line agree to within 0.2 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+     "p_cover": 0.4878103185669739,
+     "p_push": 0.029698551118178207,
+     "reason": "Line sits inside the market's own 0.1pt uncertainty band (-14.1 to -14.0); no edge worth acting on.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -1327,34 +1379,34 @@
     "picks": {
      "kalshi_ml": {
       "confidence": "no-play",
-      "edge": -0.8699999999999992,
-      "estimate": -14.87,
+      "edge": -0.2699999999999996,
+      "estimate": -14.27,
       "line": -14.0,
-      "p_cover": 0.5110333089324804,
-      "p_push": 0.029735674566446324,
-      "reason": "Market and line agree to within 0.9 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "p_cover": 0.4931675556621623,
+      "p_push": 0.02969175683373687,
+      "reason": "Market and line agree to within 0.3 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": -0.09999999999999964,
-      "estimate": -14.1,
+      "edge": -0.07000000000000028,
+      "estimate": -14.07,
       "line": -14.0,
-      "p_cover": 0.488072425152699,
-      "p_push": 0.029814695590365425,
+      "p_cover": 0.48722828334866575,
+      "p_push": 0.02969887887382361,
       "reason": "Market and line agree to within 0.1 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "master": {
       "confidence": "no-play",
-      "edge": -0.15929600000000121,
-      "estimate": -14.159296000000001,
+      "edge": -0.08960400000000135,
+      "estimate": -14.089604000000001,
       "line": -14.0,
-      "p_cover": 0.48984003974641577,
-      "p_push": 0.02981306609360257,
-      "reason": "Market and line agree to within 0.2 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "p_cover": 0.4878103185669739,
+      "p_push": 0.029698551118178207,
+      "reason": "Line sits inside the market's own 0.1pt uncertainty band (-14.1 to -14.0); no edge worth acting on.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -1364,8 +1416,8 @@
       "edge": 9.1,
       "estimate": -4.9,
       "line": -14.0,
-      "p_cover": 0.7361330894844835,
-      "p_push": 0.022511799597748516,
+      "p_cover": 0.7353541369529679,
+      "p_push": 0.022470912340381677,
       "reason": "Estimate Indiana -4.9; line is Indiana -14.0. At that number the market gives UCLA a 74% chance to cover. Edge 9.1 pts. Take UCLA +14.0.",
       "side": "home",
       "team": "UCLA"
@@ -1532,6 +1584,32 @@
    },
    "home_team": "Stephen F. Austin",
    "kickoff": "2026-12-05T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 45.5,
+    "margin_low": 41.5,
+    "source": "kalshi"
+   },
    "title": "Lehigh vs Stephen F. Austin"
   },
   "KXNCAAFSPREAD-26DEC05MONTTARL": {
@@ -1768,26 +1846,26 @@
     "vegas_home_favored_by": 8.5
    },
    "final": {
-    "at": "2026-12-05T22:37:19.363543+00:00",
-    "band": 0.4,
-    "blended_margin": 7.91,
-    "dollar_volume": 15661,
-    "fraction_traded": 0.769,
-    "implied_margin": 7.92,
-    "kalshi_weight": 0.983,
-    "margin_high": 8.11,
-    "margin_low": 7.71,
-    "master_margin": 8.24,
-    "minutes_before_kickoff": 263,
-    "open_interest": 6734,
+    "at": "2026-12-05T23:52:03.177387+00:00",
+    "band": 0.23,
+    "blended_margin": 7.97,
+    "dollar_volume": 25536,
+    "fraction_traded": 0.846,
+    "implied_margin": 7.97,
+    "kalshi_weight": 0.994,
+    "margin_high": 8.09,
+    "margin_low": 7.86,
+    "master_margin": 8.14,
+    "minutes_before_kickoff": 188,
+    "open_interest": 9240,
     "pick": {
      "confidence": "no-play",
-     "edge": 0.7369500000000002,
-     "estimate": 8.23695,
+     "edge": 0.6363520000000005,
+     "estimate": 8.136352,
      "line": 7.5,
-     "p_cover": 0.5208463339148005,
+     "p_cover": 0.5184569775085173,
      "p_push": 0.0,
-     "reason": "Market and line agree to within 0.7 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+     "reason": "Market and line agree to within 0.6 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -1795,34 +1873,34 @@
     "picks": {
      "kalshi_ml": {
       "confidence": "lean",
-      "edge": 1.4499999999999993,
-      "estimate": 8.95,
+      "edge": 1.2899999999999991,
+      "estimate": 8.79,
       "line": 7.5,
-      "p_cover": 0.5409484731791515,
+      "p_cover": 0.5373628451199074,
       "p_push": 0.0,
-      "reason": "Estimate South Dakota -8.9; line is South Dakota -7.5. At that number the market gives South Dakota a 54% chance to cover. Edge 1.4 pts. Take South Dakota -7.5.",
+      "reason": "Estimate South Dakota -8.8; line is South Dakota -7.5. At that number the market gives South Dakota a 54% chance to cover. Edge 1.3 pts. Take South Dakota -7.5.",
       "side": "home",
       "team": "South Dakota"
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": 0.41999999999999993,
-      "estimate": 7.92,
+      "edge": 0.46999999999999975,
+      "estimate": 7.97,
       "line": 7.5,
-      "p_cover": 0.5118853224879176,
+      "p_cover": 0.5136348611337648,
       "p_push": 0.0,
-      "reason": "Market and line agree to within 0.4 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "reason": "Market and line agree to within 0.5 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "master": {
       "confidence": "no-play",
-      "edge": 0.7369500000000002,
-      "estimate": 8.23695,
+      "edge": 0.6363520000000005,
+      "estimate": 8.136352,
       "line": 7.5,
-      "p_cover": 0.5208463339148005,
+      "p_cover": 0.5184569775085173,
       "p_push": 0.0,
-      "reason": "Market and line agree to within 0.7 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "reason": "Market and line agree to within 0.6 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -2000,6 +2078,32 @@
    },
    "home_team": "Lamar",
    "kickoff": "2026-12-05T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": false,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -2.5,
+    "margin_low": -6.5,
+    "source": "kalshi"
+   },
    "title": "Austin Peay vs Lamar"
   },
   "KXNCAAFSPREAD-26DEC05TEXUGA": {
@@ -2312,6 +2416,32 @@
    },
    "home_team": "Youngstown St.",
    "kickoff": "2026-12-05T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 6.5,
+    "margin_low": 2.5,
+    "source": "kalshi"
+   },
    "title": "Tennessee Tech vs Youngstown St."
   },
   "KXNCAAFSPREAD-26DEC05TOLBUFF": {
@@ -2468,6 +2598,32 @@
    },
    "home_team": "Buffalo",
    "kickoff": "2026-12-05T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": false,
+      "final_correct": false
+     }
+    },
+    "margin_high": 1.5,
+    "margin_low": -1.5,
+    "source": "kalshi"
+   },
    "title": "Toledo vs Buffalo"
   },
   "KXNCAAFSPREAD-26DEC05UNDMER": {
@@ -2624,6 +2780,32 @@
    },
    "home_team": "Mercer",
    "kickoff": "2026-12-05T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 44.5,
+    "margin_low": 40.5,
+    "source": "kalshi"
+   },
    "title": "North Dakota vs Mercer"
   },
   "KXNCAAFSPREAD-26DEC05UNTUTSA": {
@@ -2704,26 +2886,26 @@
     "vegas_home_favored_by": 6.5
    },
    "final": {
-    "at": "2026-12-05T22:37:19.363543+00:00",
-    "band": 0.43,
-    "blended_margin": 4.3,
-    "dollar_volume": 216631,
+    "at": "2026-12-05T23:52:03.177387+00:00",
+    "band": 0.26,
+    "blended_margin": 4.07,
+    "dollar_volume": 293163,
     "fraction_traded": 0.968,
-    "implied_margin": 4.29,
-    "kalshi_weight": 0.98,
-    "margin_high": 4.5,
-    "margin_low": 4.07,
-    "master_margin": 4.62,
-    "minutes_before_kickoff": 143,
-    "open_interest": 220291,
+    "implied_margin": 4.06,
+    "kalshi_weight": 0.993,
+    "margin_high": 4.2,
+    "margin_low": 3.94,
+    "master_margin": 4.3,
+    "minutes_before_kickoff": 68,
+    "open_interest": 305762,
     "pick": {
      "confidence": "no-play",
-     "edge": -0.3843059999999996,
-     "estimate": 4.615694,
+     "edge": -0.7047460000000001,
+     "estimate": 4.295254,
      "line": 5.0,
-     "p_cover": 0.496606802017749,
-     "p_push": 0.029306235225949495,
-     "reason": "Market and line agree to within 0.4 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+     "p_cover": 0.505977767352652,
+     "p_push": 0.029139775238552656,
+     "reason": "Market and line agree to within 0.7 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -2731,34 +2913,34 @@
     "picks": {
      "kalshi_ml": {
       "confidence": "no-play",
-      "edge": -0.15000000000000036,
-      "estimate": 4.85,
+      "edge": -0.2599999999999998,
+      "estimate": 4.74,
       "line": 5.0,
-      "p_cover": 0.4897361082851174,
-      "p_push": 0.029318850049746437,
-      "reason": "Market and line agree to within 0.2 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "p_cover": 0.4929930811892972,
+      "p_push": 0.02918239078864332,
+      "reason": "Market and line agree to within 0.3 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "kalshi_spread": {
       "confidence": "no-play",
-      "edge": -0.71,
-      "estimate": 4.29,
+      "edge": -0.9400000000000004,
+      "estimate": 4.06,
       "line": 5.0,
-      "p_cover": 0.5061588887481638,
-      "p_push": 0.029270361434904135,
-      "reason": "Market and line agree to within 0.7 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "p_cover": 0.5128440325734676,
+      "p_push": 0.02910141557457907,
+      "reason": "Market and line agree to within 0.9 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
      },
      "master": {
       "confidence": "no-play",
-      "edge": -0.3843059999999996,
-      "estimate": 4.615694,
+      "edge": -0.7047460000000001,
+      "estimate": 4.295254,
       "line": 5.0,
-      "p_cover": 0.496606802017749,
-      "p_push": 0.029306235225949495,
-      "reason": "Market and line agree to within 0.4 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "p_cover": 0.505977767352652,
+      "p_push": 0.029139775238552656,
+      "reason": "Market and line agree to within 0.7 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -2768,8 +2950,8 @@
       "edge": -0.5999999999999996,
       "estimate": 4.4,
       "line": 5.0,
-      "p_cover": 0.5029329188690812,
-      "p_push": 0.0292848585480458,
+      "p_cover": 0.5029197074613133,
+      "p_push": 0.029153340189236213,
       "reason": "Market and line agree to within 0.6 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
       "side": null,
       "team": null
@@ -2936,6 +3118,32 @@
    },
    "home_team": "Miami (FL)",
    "kickoff": "2026-12-05T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": -2.5,
+    "margin_low": -3.5,
+    "source": "kalshi"
+   },
    "title": "Wake Forest vs Miami (FL)"
   },
   "KXNCAAFSPREAD-26DEC05WEBSDST": {
@@ -3092,31 +3300,57 @@
    },
    "home_team": "South Dakota St.",
    "kickoff": "2026-12-05T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 36.5,
+    "margin_low": 32.5,
+    "source": "kalshi"
+   },
    "title": "Weber St. vs South Dakota St."
   },
   "KXNCAAFSPREAD-26DEC12NAVYARMY": {
    "away_team": "Navy",
    "decision": {
-    "at": "2026-12-05T22:37:19.363543+00:00",
-    "band": 4.32,
-    "blended_margin": 0.36,
-    "dollar_volume": 21258,
-    "fraction_traded": 0.308,
-    "implied_margin": 0.36,
+    "at": "2026-12-05T23:52:03.177387+00:00",
+    "band": 0.92,
+    "blended_margin": -1.12,
+    "dollar_volume": 23383,
+    "fraction_traded": 0.346,
+    "implied_margin": -1.12,
     "kalshi_weight": 1.0,
-    "margin_high": 2.82,
+    "margin_high": -0.58,
     "margin_low": -1.5,
-    "master_margin": 0.38,
-    "minutes_before_kickoff": 9863,
-    "open_interest": 1953,
+    "master_margin": 0.09,
+    "minutes_before_kickoff": 9788,
+    "open_interest": 1993,
     "pick": {
-     "confidence": "no-signal",
+     "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.38,
+     "estimate": 0.09,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: 4.3pt uncertainty band.",
+     "reason": "No Vegas line available - enter one to grade this game.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -3125,7 +3359,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.38,
+      "estimate": 0.37,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3136,7 +3370,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.36,
+      "estimate": -1.12,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3145,13 +3379,13 @@
       "team": null
      },
      "master": {
-      "confidence": "no-signal",
+      "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.38,
+      "estimate": 0.09,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: 4.3pt uncertainty band.",
+      "reason": "No Vegas line available - enter one to grade this game.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -3168,30 +3402,30 @@
       "team": null
      }
     },
-    "tier": "D",
+    "tier": "C",
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-05T22:37:19.363543+00:00",
-    "band": 4.32,
-    "blended_margin": 0.36,
-    "dollar_volume": 21258,
-    "fraction_traded": 0.308,
-    "implied_margin": 0.36,
+    "at": "2026-12-05T23:52:03.177387+00:00",
+    "band": 0.92,
+    "blended_margin": -1.12,
+    "dollar_volume": 23383,
+    "fraction_traded": 0.346,
+    "implied_margin": -1.12,
     "kalshi_weight": 1.0,
-    "margin_high": 2.82,
+    "margin_high": -0.58,
     "margin_low": -1.5,
-    "master_margin": 0.38,
-    "minutes_before_kickoff": 9863,
-    "open_interest": 1953,
+    "master_margin": 0.09,
+    "minutes_before_kickoff": 9788,
+    "open_interest": 1993,
     "pick": {
-     "confidence": "no-signal",
+     "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.38,
+     "estimate": 0.09,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
-     "reason": "Insufficient market: 4.3pt uncertainty band.",
+     "reason": "No Vegas line available - enter one to grade this game.",
      "side": null,
      "strategy_version": "v2",
      "team": null
@@ -3200,7 +3434,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.38,
+      "estimate": 0.37,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3211,7 +3445,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.36,
+      "estimate": -1.12,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3220,13 +3454,13 @@
       "team": null
      },
      "master": {
-      "confidence": "no-signal",
+      "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.38,
+      "estimate": 0.09,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
-      "reason": "Insufficient market: 4.3pt uncertainty band.",
+      "reason": "No Vegas line available - enter one to grade this game.",
       "side": null,
       "strategy_version": "v2",
       "team": null
@@ -3243,7 +3477,7 @@
       "team": null
      }
     },
-    "tier": "D",
+    "tier": "C",
     "vegas_home_favored_by": null
    },
    "home_team": "Army",
