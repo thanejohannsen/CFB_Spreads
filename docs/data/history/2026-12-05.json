@@ -3383,22 +3383,22 @@
   "KXNCAAFSPREAD-26DEC12NAVYARMY": {
    "away_team": "Navy",
    "decision": {
-    "at": "2026-12-06T03:42:59.145830+00:00",
-    "band": 1.09,
-    "blended_margin": -0.89,
-    "dollar_volume": 33042,
+    "at": "2026-12-06T06:05:18.208711+00:00",
+    "band": 0.87,
+    "blended_margin": -0.96,
+    "dollar_volume": 36672,
     "fraction_traded": 0.346,
-    "implied_margin": -0.89,
+    "implied_margin": -0.96,
     "kalshi_weight": 1.0,
-    "margin_high": 0.21,
+    "margin_high": -0.01,
     "margin_low": -0.88,
-    "master_margin": 0.08,
-    "minutes_before_kickoff": 9557,
-    "open_interest": 2258,
+    "master_margin": -0.24,
+    "minutes_before_kickoff": 9415,
+    "open_interest": 2336,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.08,
+     "estimate": -0.24,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3411,7 +3411,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.14,
+      "estimate": -0.07,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3422,7 +3422,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -0.89,
+      "estimate": -0.96,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3433,7 +3433,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.08,
+      "estimate": -0.24,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3454,26 +3454,26 @@
       "team": null
      }
     },
-    "tier": "C",
+    "tier": "B",
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-06T03:42:59.145830+00:00",
-    "band": 1.09,
-    "blended_margin": -0.89,
-    "dollar_volume": 33042,
+    "at": "2026-12-06T06:05:18.208711+00:00",
+    "band": 0.87,
+    "blended_margin": -0.96,
+    "dollar_volume": 36672,
     "fraction_traded": 0.346,
-    "implied_margin": -0.89,
+    "implied_margin": -0.96,
     "kalshi_weight": 1.0,
-    "margin_high": 0.21,
+    "margin_high": -0.01,
     "margin_low": -0.88,
-    "master_margin": 0.08,
-    "minutes_before_kickoff": 9557,
-    "open_interest": 2258,
+    "master_margin": -0.24,
+    "minutes_before_kickoff": 9415,
+    "open_interest": 2336,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.08,
+     "estimate": -0.24,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3486,7 +3486,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.14,
+      "estimate": -0.07,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3497,7 +3497,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -0.89,
+      "estimate": -0.96,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3508,7 +3508,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.08,
+      "estimate": -0.24,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3529,7 +3529,7 @@
       "team": null
      }
     },
-    "tier": "C",
+    "tier": "B",
     "vegas_home_favored_by": null
    },
    "home_team": "Army",
