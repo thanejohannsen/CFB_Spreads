@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:55:28.557283+00:00",
+ "generated_at": "2026-12-06T16:15:57.080083+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -672,9 +672,9 @@
     },
     "lens_kalshi_ml_final": {
      "wins": 2,
-     "losses": 3,
-     "total": 5,
-     "pct": 0.4
+     "losses": 4,
+     "total": 6,
+     "pct": 0.3333
     },
     "lens_kalshi_spread": {
      "wins": 0,
@@ -683,10 +683,10 @@
      "pct": null
     },
     "lens_sp_plus": {
-     "wins": 3,
+     "wins": 5,
      "losses": 3,
-     "total": 6,
-     "pct": 0.5
+     "total": 8,
+     "pct": 0.625
     }
    }
   }
@@ -726,9 +726,9 @@
    },
    "lens_kalshi_ml_final": {
     "wins": 2,
-    "losses": 3,
-    "total": 5,
-    "pct": 0.4
+    "losses": 4,
+    "total": 6,
+    "pct": 0.3333
    },
    "lens_kalshi_spread": {
     "wins": 0,
@@ -737,10 +737,10 @@
     "pct": null
    },
    "lens_sp_plus": {
-    "wins": 3,
+    "wins": 5,
     "losses": 3,
-    "total": 6,
-    "pct": 0.5
+    "total": 8,
+    "pct": 0.625
    }
   }
  },
@@ -854,21 +854,21 @@
    ],
    "season": {
     "wins": 42,
-    "losses": 44,
-    "total": 86,
-    "pct": 0.4884
+    "losses": 45,
+    "total": 87,
+    "pct": 0.4828
    },
    "superseded": 18,
    "open": {
     "live": 1,
-    "pending": 1,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
     "wins": 2,
-    "losses": 3,
-    "total": 5,
-    "pct": 0.4
+    "losses": 4,
+    "total": 6,
+    "pct": 0.3333
    }
   },
   {
@@ -886,7 +886,7 @@
    },
    "superseded": 0,
    "open": {
-    "live": 1,
+    "live": 0,
     "pending": 0,
     "awaiting": 0
    },
@@ -905,22 +905,22 @@
    "tiers": null,
    "versions": null,
    "season": {
-    "wins": 214,
+    "wins": 216,
     "losses": 219,
-    "total": 433,
-    "pct": 0.4942
+    "total": 435,
+    "pct": 0.4966
    },
    "superseded": 0,
    "open": {
     "live": 0,
-    "pending": 2,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 3,
+    "wins": 5,
     "losses": 3,
-    "total": 6,
-    "pct": 0.5
+    "total": 8,
+    "pct": 0.625
    }
   }
  ],
@@ -977,16 +977,16 @@
    "key": "sp_plus",
    "label": "SP+ vs Vegas Spread",
    "season": {
-    "wins": 214,
+    "wins": 216,
     "losses": 219,
-    "total": 433,
-    "pct": 0.4942
+    "total": 435,
+    "pct": 0.4966
    },
    "last_week": {
-    "wins": 3,
+    "wins": 5,
     "losses": 3,
-    "total": 6,
-    "pct": 0.5
+    "total": 8,
+    "pct": 0.625
    }
   }
  ],
@@ -1048,10 +1048,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 527,
-  "same_pick": 484,
-  "same_pick_total": 527
+  "samples": 529,
+  "same_pick": 486,
+  "same_pick_total": 529
  },
- "graded_games": 903,
+ "graded_games": 906,
  "ungraded": null
 }

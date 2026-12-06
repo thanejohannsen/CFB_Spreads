@@ -1067,7 +1067,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 2.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1086,9 +1086,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 5.5,
-    "margin_low": 1.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Alabama A&M vs Prairie View A&M"
   },
@@ -1249,7 +1249,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 29.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1268,9 +1268,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 32.5,
-    "margin_low": 28.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Harvard vs Montana St."
   },
@@ -1428,6 +1428,32 @@
    },
    "home_team": "UCLA",
    "kickoff": "2026-12-06T01:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -10.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Indiana vs UCLA"
   },
   "KXNCAAFSPREAD-26DEC05LEHSFA": {
@@ -1587,7 +1613,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 45.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1606,9 +1632,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 45.5,
-    "margin_low": 41.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Lehigh vs Stephen F. Austin"
   },
@@ -1769,7 +1795,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 35.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -1788,9 +1814,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 37.5,
-    "margin_low": 33.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Montana vs Tarleton St."
   },
@@ -1948,6 +1974,32 @@
    },
    "home_team": "South Dakota",
    "kickoff": "2026-12-06T03:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": false
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Northern Arizona vs South Dakota"
   },
   "KXNCAAFSPREAD-26DEC05PEAYLAM": {
@@ -2107,7 +2159,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": false,
-    "home_margin": null,
+    "home_margin": -6.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -2126,9 +2178,9 @@
       "final_correct": null
      }
     },
-    "margin_high": -2.5,
-    "margin_low": -6.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Austin Peay vs Lamar"
   },
@@ -2308,9 +2360,9 @@
       "final_correct": true
      }
     },
-    "margin_high": 17.5,
-    "margin_low": 16.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Texas vs Georgia"
   },
@@ -2471,7 +2523,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 3.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -2490,9 +2542,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 6.5,
-    "margin_low": 2.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Tennessee Tech vs Youngstown St."
   },
@@ -2653,7 +2705,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": -1.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -2672,9 +2724,9 @@
       "final_correct": false
      }
     },
-    "margin_high": 1.5,
-    "margin_low": -1.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Toledo vs Buffalo"
   },
@@ -2835,7 +2887,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 41.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -2854,9 +2906,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 44.5,
-    "margin_low": 40.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "North Dakota vs Mercer"
   },
@@ -3014,6 +3066,32 @@
    },
    "home_team": "UTSA",
    "kickoff": "2026-12-06T01:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 1.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "North Texas vs UTSA"
   },
   "KXNCAAFSPREAD-26DEC05WAKEMIA": {
@@ -3192,9 +3270,9 @@
       "final_correct": true
      }
     },
-    "margin_high": -2.5,
-    "margin_low": -3.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Wake Forest vs Miami (FL)"
   },
@@ -3355,7 +3433,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 35.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -3374,9 +3452,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 36.5,
-    "margin_low": 32.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Weber St. vs South Dakota St."
   },
