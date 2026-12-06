@@ -1766,6 +1766,32 @@
    },
    "home_team": "Tarleton St.",
    "kickoff": "2026-12-05T21:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 37.5,
+    "margin_low": 33.5,
+    "source": "kalshi"
+   },
    "title": "Montana vs Tarleton St."
   },
   "KXNCAAFSPREAD-26DEC05NAUSDAK": {
@@ -2260,6 +2286,32 @@
    },
    "home_team": "Georgia",
    "kickoff": "2026-12-05T21:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 17.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": 17.5,
+    "margin_low": 16.5,
+    "source": "kalshi"
+   },
    "title": "Texas vs Georgia"
   },
   "KXNCAAFSPREAD-26DEC05TNTCYSU": {
@@ -3331,22 +3383,22 @@
   "KXNCAAFSPREAD-26DEC12NAVYARMY": {
    "away_team": "Navy",
    "decision": {
-    "at": "2026-12-05T23:52:03.177387+00:00",
-    "band": 0.92,
-    "blended_margin": -1.12,
-    "dollar_volume": 23383,
+    "at": "2026-12-06T03:42:59.145830+00:00",
+    "band": 1.09,
+    "blended_margin": -0.89,
+    "dollar_volume": 33042,
     "fraction_traded": 0.346,
-    "implied_margin": -1.12,
+    "implied_margin": -0.89,
     "kalshi_weight": 1.0,
-    "margin_high": -0.58,
-    "margin_low": -1.5,
-    "master_margin": 0.09,
-    "minutes_before_kickoff": 9788,
-    "open_interest": 1993,
+    "margin_high": 0.21,
+    "margin_low": -0.88,
+    "master_margin": 0.08,
+    "minutes_before_kickoff": 9557,
+    "open_interest": 2258,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.09,
+     "estimate": 0.08,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3359,7 +3411,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.37,
+      "estimate": 0.14,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3370,7 +3422,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.12,
+      "estimate": -0.89,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3381,7 +3433,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.09,
+      "estimate": 0.08,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3406,22 +3458,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-05T23:52:03.177387+00:00",
-    "band": 0.92,
-    "blended_margin": -1.12,
-    "dollar_volume": 23383,
+    "at": "2026-12-06T03:42:59.145830+00:00",
+    "band": 1.09,
+    "blended_margin": -0.89,
+    "dollar_volume": 33042,
     "fraction_traded": 0.346,
-    "implied_margin": -1.12,
+    "implied_margin": -0.89,
     "kalshi_weight": 1.0,
-    "margin_high": -0.58,
-    "margin_low": -1.5,
-    "master_margin": 0.09,
-    "minutes_before_kickoff": 9788,
-    "open_interest": 1993,
+    "margin_high": 0.21,
+    "margin_low": -0.88,
+    "master_margin": 0.08,
+    "minutes_before_kickoff": 9557,
+    "open_interest": 2258,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 0.09,
+     "estimate": 0.08,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3434,7 +3486,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.37,
+      "estimate": 0.14,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3445,7 +3497,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.12,
+      "estimate": -0.89,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3456,7 +3508,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 0.09,
+      "estimate": 0.08,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
