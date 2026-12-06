@@ -1,0 +1,162 @@
+{
+ "games": {
+  "KXNCAAFSPREAD-26DEC12NAVYARMY": {
+   "away_team": "Navy",
+   "decision": {
+    "at": "2026-12-06T06:55:28.536392+00:00",
+    "band": 3.7,
+    "blended_margin": 0.82,
+    "dollar_volume": 40020,
+    "fraction_traded": 0.346,
+    "implied_margin": -0.22,
+    "kalshi_weight": 0.396,
+    "margin_high": 2.2,
+    "margin_low": -1.5,
+    "master_margin": 0.1,
+    "minutes_before_kickoff": 9425,
+    "open_interest": 2346,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": 0.09974400000000007,
+     "line": 1.5,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: 3.7pt uncertainty band.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "lean",
+      "edge": -1.43,
+      "estimate": 0.07,
+      "line": 1.5,
+      "p_cover": 0.5490162679431136,
+      "p_push": 0.0,
+      "reason": "Estimate Army -0.1; line is Army -1.5. At that number the market gives Navy a 55% chance to cover. Edge 1.4 pts. Take Navy +1.5.",
+      "side": "away",
+      "team": "Navy"
+     },
+     "kalshi_spread": {
+      "confidence": "lean",
+      "edge": -1.72,
+      "estimate": -0.22,
+      "line": 1.5,
+      "p_cover": 0.5588722423445308,
+      "p_push": 0.0,
+      "reason": "Estimate Navy -0.2; line is Army -1.5. At that number the market gives Navy a 56% chance to cover. Edge 1.7 pts. Take Navy +1.5.",
+      "side": "away",
+      "team": "Navy"
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": 0.09974400000000007,
+      "line": 1.5,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: 3.7pt uncertainty band.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": -0.5,
+      "estimate": 1.0,
+      "line": 1.5,
+      "p_cover": 0.5171870026294341,
+      "p_push": 0.0,
+      "reason": "Market and line agree to within 0.5 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": 1.5
+   },
+   "final": {
+    "at": "2026-12-06T06:55:28.536392+00:00",
+    "band": 3.7,
+    "blended_margin": 0.82,
+    "dollar_volume": 40020,
+    "fraction_traded": 0.346,
+    "implied_margin": -0.22,
+    "kalshi_weight": 0.396,
+    "margin_high": 2.2,
+    "margin_low": -1.5,
+    "master_margin": 0.1,
+    "minutes_before_kickoff": 9425,
+    "open_interest": 2346,
+    "pick": {
+     "confidence": "no-signal",
+     "edge": 0.0,
+     "estimate": 0.09974400000000007,
+     "line": 1.5,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "Insufficient market: 3.7pt uncertainty band.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "lean",
+      "edge": -1.43,
+      "estimate": 0.07,
+      "line": 1.5,
+      "p_cover": 0.5490162679431136,
+      "p_push": 0.0,
+      "reason": "Estimate Army -0.1; line is Army -1.5. At that number the market gives Navy a 55% chance to cover. Edge 1.4 pts. Take Navy +1.5.",
+      "side": "away",
+      "team": "Navy"
+     },
+     "kalshi_spread": {
+      "confidence": "lean",
+      "edge": -1.72,
+      "estimate": -0.22,
+      "line": 1.5,
+      "p_cover": 0.5588722423445308,
+      "p_push": 0.0,
+      "reason": "Estimate Navy -0.2; line is Army -1.5. At that number the market gives Navy a 56% chance to cover. Edge 1.7 pts. Take Navy +1.5.",
+      "side": "away",
+      "team": "Navy"
+     },
+     "master": {
+      "confidence": "no-signal",
+      "edge": 0.0,
+      "estimate": 0.09974400000000007,
+      "line": 1.5,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "Insufficient market: 3.7pt uncertainty band.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": -0.5,
+      "estimate": 1.0,
+      "line": 1.5,
+      "p_cover": 0.5171870026294341,
+      "p_push": 0.0,
+      "reason": "Market and line agree to within 0.5 pts. Anything under 1 pt is inside the vig, so there is nothing to bet here.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "D",
+    "vegas_home_favored_by": 1.5
+   },
+   "home_team": "Army",
+   "kickoff": "2026-12-12T20:00:00+00:00",
+   "title": "Navy vs Army"
+  }
+ },
+ "season": 2026,
+ "week_key": "2026-12-12"
+}
