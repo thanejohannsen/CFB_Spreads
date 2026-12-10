@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:24:47.705466+00:00",
+ "generated_at": "2026-12-10T17:27:13.451268+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -912,8 +912,8 @@
    },
    "superseded": 0,
    "open": {
-    "live": 1,
-    "pending": 0,
+    "live": 0,
+    "pending": 1,
     "awaiting": 0
    },
    "last_week": {
