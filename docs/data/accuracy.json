@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T02:11:33.865777+00:00",
+ "generated_at": "2026-12-12T08:02:34.994984+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -689,10 +689,63 @@
      "pct": 0.625
     }
    }
+  },
+  {
+   "week_key": "2026-12-12",
+   "decision": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "final": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "records": {
+    "headline": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "thursday_all": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml_final": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_spread": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_sp_plus": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    }
+   }
   }
  ],
  "last_week": {
-  "week_key": "2026-12-05",
+  "week_key": "2026-12-12",
   "decision": {
    "wins": 0,
    "losses": 0,
@@ -701,16 +754,16 @@
   },
   "final": {
    "wins": 0,
-   "losses": 1,
-   "total": 1,
-   "pct": 0.0
+   "losses": 0,
+   "total": 0,
+   "pct": null
   },
   "records": {
    "headline": {
     "wins": 0,
-    "losses": 1,
-    "total": 1,
-    "pct": 0.0
+    "losses": 0,
+    "total": 0,
+    "pct": null
    },
    "thursday_all": {
     "wins": 0,
@@ -725,10 +778,10 @@
     "pct": null
    },
    "lens_kalshi_ml_final": {
-    "wins": 2,
-    "losses": 4,
-    "total": 6,
-    "pct": 0.3333
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
    },
    "lens_kalshi_spread": {
     "wins": 0,
@@ -737,10 +790,10 @@
     "pct": null
    },
    "lens_sp_plus": {
-    "wins": 5,
-    "losses": 3,
-    "total": 8,
-    "pct": 0.625
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
    }
   }
  },
@@ -776,15 +829,15 @@
    },
    "superseded": 3,
    "open": {
-    "live": 1,
+    "live": 2,
     "pending": 0,
     "awaiting": 0
    },
    "last_week": {
     "wins": 0,
-    "losses": 1,
-    "total": 1,
-    "pct": 0.0
+    "losses": 0,
+    "total": 0,
+    "pct": null
    }
   },
   {
@@ -860,15 +913,15 @@
    },
    "superseded": 18,
    "open": {
-    "live": 0,
+    "live": 1,
     "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 2,
-    "losses": 4,
-    "total": 6,
-    "pct": 0.3333
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
    }
   },
   {
@@ -917,10 +970,10 @@
     "awaiting": 0
    },
    "last_week": {
-    "wins": 5,
-    "losses": 3,
-    "total": 8,
-    "pct": 0.625
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
    }
   }
  ],
@@ -983,10 +1036,10 @@
     "pct": 0.4966
    },
    "last_week": {
-    "wins": 5,
-    "losses": 3,
-    "total": 8,
-    "pct": 0.625
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
    }
   }
  ],
@@ -1052,6 +1105,6 @@
   "same_pick": 486,
   "same_pick_total": 529
  },
- "graded_games": 906,
+ "graded_games": 907,
  "ungraded": null
 }
