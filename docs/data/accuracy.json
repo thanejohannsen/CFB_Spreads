@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:46:43.881492+00:00",
+ "generated_at": "2026-12-13T06:15:29.906795+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -736,10 +736,10 @@
      "pct": null
     },
     "lens_sp_plus": {
-     "wins": 0,
+     "wins": 1,
      "losses": 0,
-     "total": 0,
-     "pct": null
+     "total": 1,
+     "pct": 1.0
     }
    }
   }
@@ -790,10 +790,10 @@
     "pct": null
    },
    "lens_sp_plus": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
-    "total": 0,
-    "pct": null
+    "total": 1,
+    "pct": 1.0
    }
   }
  },
@@ -958,22 +958,22 @@
    "tiers": null,
    "versions": null,
    "season": {
-    "wins": 216,
+    "wins": 217,
     "losses": 219,
-    "total": 435,
-    "pct": 0.4966
+    "total": 436,
+    "pct": 0.4977
    },
    "superseded": 0,
    "open": {
     "live": 0,
-    "pending": 1,
+    "pending": 0,
     "awaiting": 0
    },
    "last_week": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
-    "total": 0,
-    "pct": null
+    "total": 1,
+    "pct": 1.0
    }
   }
  ],
@@ -1030,16 +1030,16 @@
    "key": "sp_plus",
    "label": "SP+ vs Vegas Spread",
    "season": {
-    "wins": 216,
+    "wins": 217,
     "losses": 219,
-    "total": 435,
-    "pct": 0.4966
+    "total": 436,
+    "pct": 0.4977
    },
    "last_week": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0,
-    "total": 0,
-    "pct": null
+    "total": 1,
+    "pct": 1.0
    }
   }
  ],
@@ -1101,10 +1101,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 529,
-  "same_pick": 486,
-  "same_pick_total": 529
+  "samples": 530,
+  "same_pick": 487,
+  "same_pick_total": 530
  },
- "graded_games": 907,
+ "graded_games": 912,
  "ungraded": null
 }

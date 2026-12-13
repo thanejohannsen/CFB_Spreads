@@ -157,7 +157,7 @@
    "result": {
     "decision_correct": null,
     "final_correct": null,
-    "home_margin": null,
+    "home_margin": 42.0,
     "lenses": {
      "kalshi_ml": {
       "decision_correct": null,
@@ -176,9 +176,9 @@
       "final_correct": null
      }
     },
-    "margin_high": 42.5,
-    "margin_low": 38.5,
-    "source": "kalshi"
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
    },
    "title": "Mercer vs Montana St."
   },
@@ -336,6 +336,32 @@
    },
    "home_team": "Army",
    "kickoff": "2026-12-12T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 3.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": true,
+      "final_correct": true
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Navy vs Army"
   },
   "KXNCAAFSPREAD-26DEC12PEAYSFA": {
@@ -492,6 +518,32 @@
    },
    "home_team": "Stephen F. Austin",
    "kickoff": "2026-12-12T20:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 24.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Austin Peay vs Stephen F. Austin"
   },
   "KXNCAAFSPREAD-26DEC12PVSCST": {
@@ -648,6 +700,32 @@
    },
    "home_team": "South Carolina St.",
    "kickoff": "2026-12-12T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -14.5,
+    "margin_low": -18.5,
+    "source": "kalshi"
+   },
    "title": "Prairie View A&M vs South Carolina St."
   },
   "KXNCAAFSPREAD-26DEC12SDAKTARL": {
@@ -804,6 +882,32 @@
    },
    "home_team": "Tarleton St.",
    "kickoff": "2026-12-13T00:45:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": -7.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": true
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "South Dakota vs Tarleton St."
   },
   "KXNCAAFSPREAD-26DEC12YSUSDST": {
@@ -960,6 +1064,32 @@
    },
    "home_team": "South Dakota St.",
    "kickoff": "2026-12-12T17:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 10.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": null,
+    "source": "cfbd"
+   },
    "title": "Youngstown St. vs South Dakota St."
   },
   "KXNCAAFSPREAD-26DEC15KENNTLSA": {
