@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T15:16:31.091166+00:00",
+ "generated_at": "2026-12-16T08:23:18.053093+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -742,10 +742,63 @@
      "pct": 1.0
     }
    }
+  },
+  {
+   "week_key": "2026-12-19",
+   "decision": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "final": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "records": {
+    "headline": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "thursday_all": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml_final": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_spread": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_sp_plus": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    }
+   }
   }
  ],
  "last_week": {
-  "week_key": "2026-12-12",
+  "week_key": "2026-12-19",
   "decision": {
    "wins": 0,
    "losses": 0,
@@ -790,10 +843,10 @@
     "pct": null
    },
    "lens_sp_plus": {
-    "wins": 1,
+    "wins": 0,
     "losses": 0,
-    "total": 1,
-    "pct": 1.0
+    "total": 0,
+    "pct": null
    }
   }
  },
@@ -970,10 +1023,10 @@
     "awaiting": 0
    },
    "last_week": {
-    "wins": 1,
+    "wins": 0,
     "losses": 0,
-    "total": 1,
-    "pct": 1.0
+    "total": 0,
+    "pct": null
    }
   }
  ],
@@ -1036,10 +1089,10 @@
     "pct": 0.4977
    },
    "last_week": {
-    "wins": 1,
+    "wins": 0,
     "losses": 0,
-    "total": 1,
-    "pct": 1.0
+    "total": 0,
+    "pct": null
    }
   }
  ],
@@ -1101,10 +1154,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 530,
-  "same_pick": 487,
-  "same_pick_total": 530
+  "samples": 532,
+  "same_pick": 489,
+  "same_pick_total": 532
  },
- "graded_games": 912,
+ "graded_games": 914,
  "ungraded": null
 }
