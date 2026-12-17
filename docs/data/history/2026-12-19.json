@@ -549,22 +549,22 @@
   "KXNCAAFSPREAD-26DEC18CINALA": {
    "away_team": "Cincinnati",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.68,
     "blended_margin": 16.85,
-    "dollar_volume": 105388,
+    "dollar_volume": 105387,
     "fraction_traded": 0.871,
     "implied_margin": 16.85,
     "kalshi_weight": 1.0,
     "margin_high": 17.18,
     "margin_low": 16.5,
-    "master_margin": 16.63,
-    "minutes_before_kickoff": 2039,
+    "master_margin": 16.61,
+    "minutes_before_kickoff": 2021,
     "open_interest": 55786,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 16.63,
+     "estimate": 16.61,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -577,7 +577,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 16.36,
+      "estimate": 16.33,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -599,7 +599,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 16.63,
+      "estimate": 16.61,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -624,22 +624,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.68,
     "blended_margin": 16.85,
-    "dollar_volume": 105388,
+    "dollar_volume": 105387,
     "fraction_traded": 0.871,
     "implied_margin": 16.85,
     "kalshi_weight": 1.0,
     "margin_high": 17.18,
     "margin_low": 16.5,
-    "master_margin": 16.63,
-    "minutes_before_kickoff": 2039,
+    "master_margin": 16.61,
+    "minutes_before_kickoff": 2021,
     "open_interest": 55786,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 16.63,
+     "estimate": 16.61,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -652,7 +652,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 16.36,
+      "estimate": 16.33,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -674,7 +674,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 16.63,
+      "estimate": 16.61,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -705,22 +705,22 @@
   "KXNCAAFSPREAD-26DEC18CONNFAU": {
    "away_team": "UConn",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.69,
     "blended_margin": -1.77,
-    "dollar_volume": 40484,
+    "dollar_volume": 40483,
     "fraction_traded": 0.931,
     "implied_margin": -1.77,
     "kalshi_weight": 1.0,
     "margin_high": -1.5,
     "margin_low": -2.19,
-    "master_margin": -1.36,
-    "minutes_before_kickoff": 2039,
+    "master_margin": -1.35,
+    "minutes_before_kickoff": 2021,
     "open_interest": 25561,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": -1.36,
+     "estimate": -1.35,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -733,7 +733,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.25,
+      "estimate": -1.24,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -755,7 +755,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.36,
+      "estimate": -1.35,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -780,22 +780,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.69,
     "blended_margin": -1.77,
-    "dollar_volume": 40484,
+    "dollar_volume": 40483,
     "fraction_traded": 0.931,
     "implied_margin": -1.77,
     "kalshi_weight": 1.0,
     "margin_high": -1.5,
     "margin_low": -2.19,
-    "master_margin": -1.36,
-    "minutes_before_kickoff": 2039,
+    "master_margin": -1.35,
+    "minutes_before_kickoff": 2021,
     "open_interest": 25561,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": -1.36,
+     "estimate": -1.35,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -808,7 +808,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.25,
+      "estimate": -1.24,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -830,7 +830,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.36,
+      "estimate": -1.35,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -861,7 +861,7 @@
   "KXNCAAFSPREAD-26DEC18INDBYU": {
    "away_team": "Indiana",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.77,
     "blended_margin": -2.07,
     "dollar_volume": 802379,
@@ -871,7 +871,7 @@
     "margin_high": -1.5,
     "margin_low": -2.27,
     "master_margin": -1.37,
-    "minutes_before_kickoff": 2039,
+    "minutes_before_kickoff": 2021,
     "open_interest": 370065,
     "pick": {
      "confidence": "no-play",
@@ -936,7 +936,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.77,
     "blended_margin": -2.07,
     "dollar_volume": 802379,
@@ -946,7 +946,7 @@
     "margin_high": -1.5,
     "margin_low": -2.27,
     "master_margin": -1.37,
-    "minutes_before_kickoff": 2039,
+    "minutes_before_kickoff": 2021,
     "open_interest": 370065,
     "pick": {
      "confidence": "no-play",
@@ -1017,7 +1017,7 @@
   "KXNCAAFSPREAD-26DEC19BSUTEX": {
    "away_team": "Boise St.",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.46,
     "blended_margin": 18.53,
     "dollar_volume": 353564,
@@ -1027,7 +1027,7 @@
     "margin_high": 18.76,
     "margin_low": 18.29,
     "master_margin": 18.66,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 108345,
     "pick": {
      "confidence": "no-play",
@@ -1092,7 +1092,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.46,
     "blended_margin": 18.53,
     "dollar_volume": 353564,
@@ -1102,7 +1102,7 @@
     "margin_high": 18.76,
     "margin_low": 18.29,
     "master_margin": 18.66,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 108345,
     "pick": {
      "confidence": "no-play",
@@ -1173,7 +1173,7 @@
   "KXNCAAFSPREAD-26DEC19IOWATENN": {
    "away_team": "Iowa",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.22,
     "blended_margin": 4.07,
     "dollar_volume": 336467,
@@ -1183,7 +1183,7 @@
     "margin_high": 4.19,
     "margin_low": 3.97,
     "master_margin": 4.2,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 188099,
     "pick": {
      "confidence": "no-play",
@@ -1248,7 +1248,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.22,
     "blended_margin": 4.07,
     "dollar_volume": 336467,
@@ -1258,7 +1258,7 @@
     "margin_high": 4.19,
     "margin_low": 3.97,
     "master_margin": 4.2,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 188099,
     "pick": {
      "confidence": "no-play",
@@ -1329,7 +1329,7 @@
   "KXNCAAFSPREAD-26DEC19SDAKSDST": {
    "away_team": "South Dakota",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 6203,
@@ -1339,7 +1339,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 1075,
     "pick": {
      "confidence": "no-signal",
@@ -1404,7 +1404,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 6203,
@@ -1414,7 +1414,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 1075,
     "pick": {
      "confidence": "no-signal",
@@ -1485,7 +1485,7 @@
   "KXNCAAFSPREAD-26DEC19SFAMTST": {
    "away_team": "Stephen F. Austin",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 8477,
@@ -1495,7 +1495,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 5051,
     "pick": {
      "confidence": "no-signal",
@@ -1560,7 +1560,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 8477,
@@ -1570,7 +1570,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 5051,
     "pick": {
      "confidence": "no-signal",
@@ -1641,7 +1641,7 @@
   "KXNCAAFSPREAD-26DEC19TTUMIA": {
    "away_team": "Texas Tech",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.77,
     "blended_margin": 7.98,
     "dollar_volume": 485109,
@@ -1651,7 +1651,7 @@
     "margin_high": 8.55,
     "margin_low": 7.77,
     "master_margin": 8.81,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 279551,
     "pick": {
      "confidence": "no-play",
@@ -1716,7 +1716,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.77,
     "blended_margin": 7.98,
     "dollar_volume": 485109,
@@ -1726,7 +1726,7 @@
     "margin_high": 8.55,
     "margin_low": 7.77,
     "master_margin": 8.81,
-    "minutes_before_kickoff": 3479,
+    "minutes_before_kickoff": 3461,
     "open_interest": 279551,
     "pick": {
      "confidence": "no-play",
@@ -1797,7 +1797,7 @@
   "KXNCAAFSPREAD-26DEC21APPMTU": {
    "away_team": "Appalachian St.",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 2.75,
     "blended_margin": -6.71,
     "dollar_volume": 3638,
@@ -1807,7 +1807,7 @@
     "margin_high": -4.5,
     "margin_low": -7.25,
     "master_margin": -6.8,
-    "minutes_before_kickoff": 6359,
+    "minutes_before_kickoff": 6341,
     "open_interest": 1609,
     "pick": {
      "confidence": "no-signal",
@@ -1872,7 +1872,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 2.75,
     "blended_margin": -6.71,
     "dollar_volume": 3638,
@@ -1882,7 +1882,7 @@
     "margin_high": -4.5,
     "margin_low": -7.25,
     "master_margin": -6.8,
-    "minutes_before_kickoff": 6359,
+    "minutes_before_kickoff": 6341,
     "open_interest": 1609,
     "pick": {
      "confidence": "no-signal",
@@ -1953,7 +1953,7 @@
   "KXNCAAFSPREAD-26DEC21WMUTXST": {
    "away_team": "Western Michigan",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.39,
     "blended_margin": 13.59,
     "dollar_volume": 5923,
@@ -1963,7 +1963,7 @@
     "margin_high": 14.02,
     "margin_low": 12.64,
     "master_margin": 13.12,
-    "minutes_before_kickoff": 6359,
+    "minutes_before_kickoff": 6341,
     "open_interest": 2506,
     "pick": {
      "confidence": "no-play",
@@ -2028,7 +2028,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.39,
     "blended_margin": 13.59,
     "dollar_volume": 5923,
@@ -2038,7 +2038,7 @@
     "margin_high": 14.02,
     "margin_low": 12.64,
     "master_margin": 13.12,
-    "minutes_before_kickoff": 6359,
+    "minutes_before_kickoff": 6341,
     "open_interest": 2506,
     "pick": {
      "confidence": "no-play",
@@ -2109,7 +2109,7 @@
   "KXNCAAFSPREAD-26DEC22ASUWASH": {
    "away_team": "Arizona St.",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.42,
     "blended_margin": 6.78,
     "dollar_volume": 4537,
@@ -2119,7 +2119,7 @@
     "margin_high": 6.92,
     "margin_low": 6.5,
     "master_margin": 6.85,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 2025,
     "pick": {
      "confidence": "no-play",
@@ -2184,7 +2184,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 0.42,
     "blended_margin": 6.78,
     "dollar_volume": 4537,
@@ -2194,7 +2194,7 @@
     "margin_high": 6.92,
     "margin_low": 6.5,
     "master_margin": 6.85,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 2025,
     "pick": {
      "confidence": "no-play",
@@ -2265,7 +2265,7 @@
   "KXNCAAFSPREAD-26DEC22DELMOH": {
    "away_team": "Delaware",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.09,
     "blended_margin": -3.02,
     "dollar_volume": 2670,
@@ -2275,7 +2275,7 @@
     "margin_high": -2.75,
     "margin_low": -3.84,
     "master_margin": -3.1,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 273,
     "pick": {
      "confidence": "no-signal",
@@ -2340,7 +2340,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.09,
     "blended_margin": -3.02,
     "dollar_volume": 2670,
@@ -2350,7 +2350,7 @@
     "margin_high": -2.75,
     "margin_low": -3.84,
     "master_margin": -3.1,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 273,
     "pick": {
      "confidence": "no-signal",
@@ -2421,7 +2421,7 @@
   "KXNCAAFSPREAD-26DEC22TOLGASO": {
    "away_team": "Toledo",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 3.99,
     "blended_margin": 11.01,
     "dollar_volume": 28298,
@@ -2431,7 +2431,7 @@
     "margin_high": 14.49,
     "margin_low": 10.5,
     "master_margin": 12.41,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 14509,
     "pick": {
      "confidence": "no-signal",
@@ -2496,7 +2496,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 3.99,
     "blended_margin": 11.01,
     "dollar_volume": 28298,
@@ -2506,7 +2506,7 @@
     "margin_high": 14.49,
     "margin_low": 10.5,
     "master_margin": 12.41,
-    "minutes_before_kickoff": 7799,
+    "minutes_before_kickoff": 7781,
     "open_interest": 14509,
     "pick": {
      "confidence": "no-signal",
@@ -2577,7 +2577,7 @@
   "KXNCAAFSPREAD-26DEC23LIBUNM": {
    "away_team": "Liberty",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 5214,
@@ -2587,7 +2587,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 0,
     "pick": {
      "confidence": "no-signal",
@@ -2652,7 +2652,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 5214,
@@ -2662,7 +2662,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 0,
     "pick": {
      "confidence": "no-signal",
@@ -2733,7 +2733,7 @@
   "KXNCAAFSPREAD-26DEC23STANORST": {
    "away_team": "Stanford",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.8,
     "blended_margin": 2.35,
     "dollar_volume": 6990,
@@ -2743,7 +2743,7 @@
     "margin_high": 2.5,
     "margin_low": 0.7,
     "master_margin": 2.38,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 10,
     "pick": {
      "confidence": "no-signal",
@@ -2808,7 +2808,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 1.8,
     "blended_margin": 2.35,
     "dollar_volume": 6990,
@@ -2818,7 +2818,7 @@
     "margin_high": 2.5,
     "margin_low": 0.7,
     "master_margin": 2.38,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 10,
     "pick": {
      "confidence": "no-signal",
@@ -2889,7 +2889,7 @@
   "KXNCAAFSPREAD-26DEC23ULLJVST": {
    "away_team": "Louisiana",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 2023,
@@ -2899,7 +2899,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 2,
     "pick": {
      "confidence": "no-signal",
@@ -2964,7 +2964,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": null,
     "blended_margin": null,
     "dollar_volume": 2023,
@@ -2974,7 +2974,7 @@
     "margin_high": null,
     "margin_low": null,
     "master_margin": null,
-    "minutes_before_kickoff": 9239,
+    "minutes_before_kickoff": 9221,
     "open_interest": 2,
     "pick": {
      "confidence": "no-signal",
@@ -3045,7 +3045,7 @@
   "KXNCAAFSPREAD-26DEC23UTSAAFA": {
    "away_team": "UTSA",
    "decision": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 4.1,
     "blended_margin": 8.71,
     "dollar_volume": 9028,
@@ -3054,13 +3054,13 @@
     "kalshi_weight": 1.0,
     "margin_high": 11.97,
     "margin_low": 7.87,
-    "master_margin": 8.43,
-    "minutes_before_kickoff": 9239,
+    "master_margin": 8.56,
+    "minutes_before_kickoff": 9221,
     "open_interest": 148,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
-     "estimate": 8.43,
+     "estimate": 8.56,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3073,7 +3073,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 8.33,
+      "estimate": 8.5,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3095,7 +3095,7 @@
      "master": {
       "confidence": "no-signal",
       "edge": 0.0,
-      "estimate": 8.43,
+      "estimate": 8.56,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3120,7 +3120,7 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2026-12-17T09:01:16.103675+00:00",
+    "at": "2026-12-17T09:19:23.220507+00:00",
     "band": 4.1,
     "blended_margin": 8.71,
     "dollar_volume": 9028,
@@ -3129,13 +3129,13 @@
     "kalshi_weight": 1.0,
     "margin_high": 11.97,
     "margin_low": 7.87,
-    "master_margin": 8.43,
-    "minutes_before_kickoff": 9239,
+    "master_margin": 8.56,
+    "minutes_before_kickoff": 9221,
     "open_interest": 148,
     "pick": {
      "confidence": "no-signal",
      "edge": 0.0,
-     "estimate": 8.43,
+     "estimate": 8.56,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3148,7 +3148,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 8.33,
+      "estimate": 8.5,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3170,7 +3170,7 @@
      "master": {
       "confidence": "no-signal",
       "edge": 0.0,
-      "estimate": 8.43,
+      "estimate": 8.56,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
