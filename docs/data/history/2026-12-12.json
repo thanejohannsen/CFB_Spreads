@@ -1610,6 +1610,32 @@
    },
    "home_team": "Fresno St.",
    "kickoff": "2026-12-16T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": null,
+    "margin_low": 20.5,
+    "source": "kalshi"
+   },
    "title": "South Alabama vs Fresno St."
   },
   "KXNCAAFSPREAD-26DEC18CINALA": {
