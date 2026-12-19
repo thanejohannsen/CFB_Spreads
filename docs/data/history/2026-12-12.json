@@ -1792,6 +1792,32 @@
    },
    "home_team": "Alabama",
    "kickoff": "2026-12-18T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 10.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 10.5,
+    "margin_low": 9.5,
+    "source": "kalshi"
+   },
    "title": "Cincinnati vs Alabama"
   },
   "KXNCAAFSPREAD-26DEC18CONNFAU": {
@@ -1948,6 +1974,32 @@
    },
    "home_team": "Florida Atlantic",
    "kickoff": "2026-12-18T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -23.5,
+    "margin_low": -26.5,
+    "source": "kalshi"
+   },
    "title": "UConn vs Florida Atlantic"
   },
   "KXNCAAFSPREAD-26DEC18INDBYU": {
