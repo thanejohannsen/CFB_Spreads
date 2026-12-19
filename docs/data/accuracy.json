@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:05:29.654338+00:00",
+ "generated_at": "2026-12-19T04:42:59.982475+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -1154,10 +1154,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 535,
-  "same_pick": 492,
-  "same_pick_total": 535
+  "samples": 536,
+  "same_pick": 493,
+  "same_pick_total": 536
  },
- "graded_games": 917,
+ "graded_games": 918,
  "ungraded": null
 }
