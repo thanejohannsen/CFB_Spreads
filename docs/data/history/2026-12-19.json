@@ -1792,6 +1792,32 @@
    },
    "home_team": "Montana St.",
    "kickoff": "2026-12-19T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 12.5,
+    "margin_low": 8.5,
+    "source": "kalshi"
+   },
    "title": "Stephen F. Austin vs Montana St."
   },
   "KXNCAAFSPREAD-26DEC19TTUMIA": {
@@ -1948,6 +1974,32 @@
    },
    "home_team": "Miami (FL)",
    "kickoff": "2026-12-19T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": 2.0,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 2.5,
+    "margin_low": 1.5,
+    "source": "kalshi"
+   },
    "title": "Texas Tech vs Miami (FL)"
   },
   "KXNCAAFSPREAD-26DEC21APPMTU": {
