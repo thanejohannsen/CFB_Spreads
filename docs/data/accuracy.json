@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T22:24:13.879400+00:00",
+ "generated_at": "2026-12-22T05:45:20.999040+00:00",
  "weeks": [
   {
    "week_key": "2026-09-12",
@@ -795,10 +795,63 @@
      "pct": null
     }
    }
+  },
+  {
+   "week_key": "2026-12-26",
+   "decision": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "final": {
+    "wins": 0,
+    "losses": 0,
+    "total": 0,
+    "pct": null
+   },
+   "records": {
+    "headline": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "thursday_all": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_ml_final": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_kalshi_spread": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    },
+    "lens_sp_plus": {
+     "wins": 0,
+     "losses": 0,
+     "total": 0,
+     "pct": null
+    }
+   }
   }
  ],
  "last_week": {
-  "week_key": "2026-12-19",
+  "week_key": "2026-12-26",
   "decision": {
    "wins": 0,
    "losses": 0,
@@ -1154,10 +1207,10 @@
  },
  "drift": {
   "median": 0.31,
-  "samples": 541,
-  "same_pick": 498,
-  "same_pick_total": 541
+  "samples": 543,
+  "same_pick": 500,
+  "same_pick_total": 543
  },
- "graded_games": 923,
+ "graded_games": 925,
  "ungraded": null
 }
