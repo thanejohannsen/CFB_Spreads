@@ -3430,6 +3430,32 @@
    },
    "home_team": "South Carolina",
    "kickoff": "2026-12-29T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 9.5,
+    "margin_low": 7.5,
+    "source": "kalshi"
+   },
    "title": "East Carolina vs South Carolina"
   },
   "KXNCAAFSPREAD-26DEC29HOUORE": {
@@ -3742,6 +3768,32 @@
    },
    "home_team": "Clemson",
    "kickoff": "2026-12-29T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": -20.5,
+    "margin_low": -23.5,
+    "source": "kalshi"
+   },
    "title": "Oklahoma St. vs Clemson"
   },
   "KXNCAAFSPREAD-26DEC30LOUAUB": {
