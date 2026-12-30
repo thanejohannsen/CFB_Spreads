@@ -3612,6 +3612,32 @@
    },
    "home_team": "Oregon",
    "kickoff": "2026-12-29T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 23.5,
+    "margin_low": 20.5,
+    "source": "kalshi"
+   },
    "title": "Houston vs Oregon"
   },
   "KXNCAAFSPREAD-26DEC29OKSTCLEM": {
