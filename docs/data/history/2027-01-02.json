@@ -2338,6 +2338,32 @@
    },
    "home_team": "Georgia",
    "kickoff": "2027-01-01T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 16.5,
+    "margin_low": 14.5,
+    "source": "kalshi"
+   },
    "title": "BYU vs Georgia"
   },
   "KXNCAAFSPREAD-27JAN01IOWAND": {
@@ -2494,6 +2520,32 @@
    },
    "home_team": "Notre Dame",
    "kickoff": "2027-01-01T19:00:00+00:00",
+   "result": {
+    "decision_correct": null,
+    "final_correct": null,
+    "home_margin": null,
+    "lenses": {
+     "kalshi_ml": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "kalshi_spread": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "master": {
+      "decision_correct": null,
+      "final_correct": null
+     },
+     "sp_plus": {
+      "decision_correct": null,
+      "final_correct": null
+     }
+    },
+    "margin_high": 13.5,
+    "margin_low": 11.5,
+    "source": "kalshi"
+   },
    "title": "Iowa vs Notre Dame"
   },
   "KXNCAAFSPREAD-27JAN01TEXWAKE": {
@@ -2730,22 +2782,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2027-01-01T21:58:51.025240+00:00",
-    "band": 0.21,
-    "blended_margin": 6.95,
-    "dollar_volume": 45993,
-    "fraction_traded": 0.742,
-    "implied_margin": 6.95,
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 0.08,
+    "blended_margin": 6.73,
+    "dollar_volume": 58810,
+    "fraction_traded": 0.871,
+    "implied_margin": 6.73,
     "kalshi_weight": 1.0,
-    "margin_high": 7.05,
-    "margin_low": 6.84,
-    "master_margin": 6.98,
-    "minutes_before_kickoff": 1261,
-    "open_interest": 20535,
+    "margin_high": 6.77,
+    "margin_low": 6.69,
+    "master_margin": 6.73,
+    "minutes_before_kickoff": 1030,
+    "open_interest": 36762,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 6.98,
+     "estimate": 6.73,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -2758,7 +2810,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 7.15,
+      "estimate": 6.73,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2769,7 +2821,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 6.95,
+      "estimate": 6.73,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2780,7 +2832,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 6.98,
+      "estimate": 6.73,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2886,22 +2938,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2027-01-01T21:58:51.025240+00:00",
-    "band": 1.48,
-    "blended_margin": -11.87,
-    "dollar_volume": 50570,
-    "fraction_traded": 0.656,
-    "implied_margin": -11.87,
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 0.23,
+    "blended_margin": -13.62,
+    "dollar_volume": 65753,
+    "fraction_traded": 0.688,
+    "implied_margin": -13.62,
     "kalshi_weight": 1.0,
-    "margin_high": -11.5,
-    "margin_low": -12.98,
-    "master_margin": -12.35,
-    "minutes_before_kickoff": 1261,
-    "open_interest": 30213,
+    "margin_high": -13.5,
+    "margin_low": -13.73,
+    "master_margin": -13.57,
+    "minutes_before_kickoff": 1030,
+    "open_interest": 42398,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": -12.35,
+     "estimate": -13.57,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -2914,7 +2966,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -12.42,
+      "estimate": -13.17,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2925,7 +2977,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -11.87,
+      "estimate": -13.62,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2936,7 +2988,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -12.35,
+      "estimate": -13.57,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -2957,7 +3009,7 @@
       "team": null
      }
     },
-    "tier": "C",
+    "tier": "A",
     "vegas_home_favored_by": null
    },
    "home_team": "Louisiana Tech",
@@ -3042,22 +3094,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2027-01-01T21:58:51.025240+00:00",
-    "band": 0.12,
-    "blended_margin": 10.0,
-    "dollar_volume": 22853,
-    "fraction_traded": 0.484,
-    "implied_margin": 10.0,
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 0.08,
+    "blended_margin": 10.05,
+    "dollar_volume": 38641,
+    "fraction_traded": 0.548,
+    "implied_margin": 10.05,
     "kalshi_weight": 1.0,
-    "margin_high": 10.07,
-    "margin_low": 9.95,
-    "master_margin": 9.99,
-    "minutes_before_kickoff": 1261,
-    "open_interest": 7838,
+    "margin_high": 10.09,
+    "margin_low": 10.01,
+    "master_margin": 10.02,
+    "minutes_before_kickoff": 1030,
+    "open_interest": 24323,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": 9.99,
+     "estimate": 10.02,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3070,7 +3122,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.92,
+      "estimate": 9.88,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3081,7 +3133,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 10.0,
+      "estimate": 10.05,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3092,7 +3144,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": 9.99,
+      "estimate": 10.02,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3198,22 +3250,22 @@
     "vegas_home_favored_by": null
    },
    "final": {
-    "at": "2027-01-01T21:58:51.025240+00:00",
-    "band": 0.32,
-    "blended_margin": -2.14,
-    "dollar_volume": 125210,
-    "fraction_traded": 0.828,
-    "implied_margin": -2.14,
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 1.32,
+    "blended_margin": -0.83,
+    "dollar_volume": 198999,
+    "fraction_traded": 0.931,
+    "implied_margin": -0.83,
     "kalshi_weight": 1.0,
-    "margin_high": -1.97,
-    "margin_low": -2.29,
-    "master_margin": -1.61,
-    "minutes_before_kickoff": 1261,
-    "open_interest": 63915,
+    "margin_high": -0.18,
+    "margin_low": -1.5,
+    "master_margin": -0.99,
+    "minutes_before_kickoff": 1030,
+    "open_interest": 102435,
     "pick": {
      "confidence": "no-play",
      "edge": 0.0,
-     "estimate": -1.61,
+     "estimate": -0.99,
      "line": 0.0,
      "p_cover": null,
      "p_push": 0.0,
@@ -3226,7 +3278,7 @@
      "kalshi_ml": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.09,
+      "estimate": -1.01,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3237,7 +3289,7 @@
      "kalshi_spread": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -2.14,
+      "estimate": -0.83,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3248,7 +3300,7 @@
      "master": {
       "confidence": "no-play",
       "edge": 0.0,
-      "estimate": -1.61,
+      "estimate": -0.99,
       "line": 0.0,
       "p_cover": null,
       "p_push": 0.0,
@@ -3269,12 +3321,168 @@
       "team": null
      }
     },
-    "tier": "A",
+    "tier": "C",
     "vegas_home_favored_by": null
    },
    "home_team": "Wisconsin",
    "kickoff": "2027-01-02T19:00:00+00:00",
    "title": "Oklahoma vs Wisconsin"
+  },
+  "KXNCAAFSPREAD-27JAN15NDUTAH": {
+   "away_team": "Notre Dame",
+   "decision": {
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 1.99,
+    "blended_margin": -5.22,
+    "dollar_volume": 42759,
+    "fraction_traded": 0.387,
+    "implied_margin": -5.22,
+    "kalshi_weight": 1.0,
+    "margin_high": -4.15,
+    "margin_low": -6.15,
+    "master_margin": -5.87,
+    "minutes_before_kickoff": 19750,
+    "open_interest": 17844,
+    "pick": {
+     "confidence": "no-play",
+     "edge": 0.0,
+     "estimate": -5.87,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "No Vegas line available - enter one to grade this game.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.89,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.22,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.87,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 1.1,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "C",
+    "vegas_home_favored_by": null
+   },
+   "final": {
+    "at": "2027-01-02T01:49:38.817900+00:00",
+    "band": 1.99,
+    "blended_margin": -5.22,
+    "dollar_volume": 42759,
+    "fraction_traded": 0.387,
+    "implied_margin": -5.22,
+    "kalshi_weight": 1.0,
+    "margin_high": -4.15,
+    "margin_low": -6.15,
+    "master_margin": -5.87,
+    "minutes_before_kickoff": 19750,
+    "open_interest": 17844,
+    "pick": {
+     "confidence": "no-play",
+     "edge": 0.0,
+     "estimate": -5.87,
+     "line": 0.0,
+     "p_cover": null,
+     "p_push": 0.0,
+     "reason": "No Vegas line available - enter one to grade this game.",
+     "side": null,
+     "strategy_version": "v2",
+     "team": null
+    },
+    "picks": {
+     "kalshi_ml": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.89,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "kalshi_spread": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.22,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     },
+     "master": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": -5.87,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "strategy_version": "v2",
+      "team": null
+     },
+     "sp_plus": {
+      "confidence": "no-play",
+      "edge": 0.0,
+      "estimate": 1.1,
+      "line": 0.0,
+      "p_cover": null,
+      "p_push": 0.0,
+      "reason": "No Vegas line available - enter one to grade this game.",
+      "side": null,
+      "team": null
+     }
+    },
+    "tier": "C",
+    "vegas_home_favored_by": null
+   },
+   "home_team": "Utah",
+   "kickoff": "2027-01-15T19:00:00+00:00",
+   "title": "Notre Dame vs Utah"
   }
  },
  "season": 2026,
